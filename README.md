@@ -2,6 +2,9 @@
 
 CS 5764 final dashboard · **Xiangxin Tang, Meizi Song, Ziliang Chen**
 
+**Live dashboard:** [meizisong888.github.io/fireworks-drought-wildfires](https://meizisong888.github.io/fireworks-drought-wildfires/)  
+**Public repository:** [meizisong888/fireworks-drought-wildfires](https://github.com/meizisong888/fireworks-drought-wildfires)
+
 A static, English-language dashboard grounded in the supplied final Part 2 notebook and its stakeholder revisions. It opens with the verified full-study finding: **3,707 of 7,132 reported fireworks fires (52.0%) were discovered July 1–7, 2015–2024, excluding WV/NY.** The interactive default is **South Dakota, 2021–2024**, following Dana Whitcomb’s preference for a state daily profile and complete reported county codes.
 
 ## Open the website
@@ -65,11 +68,13 @@ On Linux, Playwright may report missing browser system libraries; install the li
 
 The completed Chromium run covers 17 groups of checks: source-to-screen values, links/reload, hover and keyboard interaction, county click-through, CSV and PNG downloads, state-normalized rates, missing and zero states, anomaly/placement/size switches, model coverage, leap days, Reset, responsive widths and intentional HTTP failure handling. See [artifacts/browser-validation.json](artifacts/browser-validation.json), [desktop capture](artifacts/dashboard-1440.png), and [mobile capture](artifacts/dashboard-390.png).
 
-Chromium was actually exercised at widths 1440, 1280, 768, 390 and 320 pixels. Firefox, Safari, assistive technology with a screen reader, an actual classroom projector, and a live GitHub Pages deployment have not been tested.
+Chromium was actually exercised at widths 1440, 1280, 768, 390 and 320 pixels. The public GitHub Pages site was also tested on November 27, 2026: HTTPS, charts, county records, filters, permalink refresh and mobile layout all passed, with no console errors or failed resources. Deployed HTML, JavaScript, metadata and drought JSON matched the local files by SHA-256. See [artifacts/live-deployment-validation.json](artifacts/live-deployment-validation.json). Firefox, Safari, assistive technology with a screen reader, and an actual classroom projector have not been tested.
 
 ## Publish `docs/` with GitHub Pages
 
-No repository remote or deployment authorization was provided; this work does **not** claim an online deployment.
+The public repository is configured to publish **`main` → `/docs`**, with HTTPS enforced. The initial Pages workflow completed successfully on November 27, 2026. To update the site, regenerate data if needed, commit the changes and push to `main`; GitHub Pages deploys automatically. The repository's website link points to the live dashboard above.
+
+For a new fork or another repository:
 
 1. Place this project in your intended GitHub repository with `docs/` at the repository root. Commit `docs/` including `docs/.nojekyll`, the scripts, requirements and documentation. The supplied analytical source can remain in the repository for reproducibility, but only `docs/` is published. Keep videos/screenshots in `artifacts/`, outside the publishing folder.
 2. Push to the branch you intend to publish, commonly `main`.

@@ -1,0 +1,22 @@
+{
+  "verifiedAt": "2026-11-27T23:41:11.947929+00:00",
+  "repository": "https://github.com/meizisong888/fireworks-drought-wildfires",
+  "url": "https://meizisong888.github.io/fireworks-drought-wildfires/",
+  "permalinkTested": "https://meizisong888.github.io/fireworks-drought-wildfires/?state=SD&period=recent&size=0&anomalies=0&time=july&geo=counties&window=july&metric=count&placed=1&county=46102",
+  "checks": [
+    "Public HTTPS page and default charts load with verified SD totals",
+    "County drill-down and lazy record data load on GitHub Pages",
+    "Filtered permalink survives online refresh",
+    "Online filter, model-unavailable state and Reset work",
+    "Deployed mobile layout has no page overflow",
+    "Live HTML, JavaScript, metadata and drought JSON match local SHA-256"
+  ],
+  "consoleErrors": [],
+  "failedResources": [],
+  "httpsEnforced": true,
+  "source": {
+    "branch": "main",
+    "path": "/docs"
+  },
+  "initialDeploymentRun": "https://github.com/meizisong888/fireworks-drought-wildfires/actions/runs/46083759464"
+}
