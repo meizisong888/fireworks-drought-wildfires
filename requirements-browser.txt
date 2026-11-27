@@ -1,0 +1,2 @@
+# Optional local QA and real-browser backup recording.
+playwright==1.65.1

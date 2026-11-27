@@ -1,0 +1,14 @@
+{
+  "sourceFilesUnchanged": 343,
+  "uniqueElementIDs": 55,
+  "localAssets": [
+    "assets/favicon.svg",
+    "assets/css/styles.css",
+    "assets/vendor/d3.v7.9.0.min.js",
+    "assets/js/app.js"
+  ],
+  "relativeImports": true,
+  "anchorsValid": true,
+  "rawArchivesOrNotebooksInDocs": false,
+  "deployableBytes": 2065980
+}

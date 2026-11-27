@@ -1,0 +1,62 @@
+[
+  {
+    "width": 390,
+    "selection": "state=ALL&period=full&geo=states&metric=population",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "selection": "state=ALL&period=recent&geo=states&metric=area",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "selection": "state=SD&period=full&county=46102",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "selection": "state=MT&period=full&metric=acres&county=30049",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "selection": "state=SD&period=full&time=year",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "selection": "state=SD&period=full&time=newyear",
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "selection": "state=ALL&period=full&geo=states&metric=population",
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "selection": "state=ALL&period=recent&geo=states&metric=area",
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "selection": "state=SD&period=full&county=46102",
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "selection": "state=MT&period=full&metric=acres&county=30049",
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "selection": "state=SD&period=full&time=year",
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "selection": "state=SD&period=full&time=newyear",
+    "overflow": false
+  }
+]

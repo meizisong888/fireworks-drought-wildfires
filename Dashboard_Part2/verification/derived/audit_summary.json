@@ -1,0 +1,603 @@
+{
+  "study_where": "fire_year >= 2015 AND fire_year <= 2024 AND state IN ('AL','AZ','AR','CA','CO','CT','DE','DC','FL','GA','ID','IL','IN','IA','KS','KY','LA','ME','MD','MA','MI','MN','MS','MO','MT','NE','NV','NH','NJ','NM','NY','NC','ND','OH','OK','OR','PA','RI','SC','SD','TN','TX','UT','VT','VA','WA','WV','WI','WY')",
+  "fireworks_where": "fire_year >= 2015 AND fire_year <= 2024 AND state IN ('AL','AZ','AR','CA','CO','CT','DE','DC','FL','GA','ID','IL','IN','IA','KS','KY','LA','ME','MD','MA','MI','MN','MS','MO','MT','NE','NV','NH','NJ','NM','NY','NC','ND','OH','OK','OR','PA','RI','SC','SD','TN','TX','UT','VT','VA','WA','WV','WI','WY') AND nwcg_general_cause = 'Fireworks'",
+  "fields": "objectid,fod_id,fpa_id,fire_year,discovery_date,discovery_doy,nwcg_cause_classification,nwcg_general_cause,fire_size,state,county,fips_code,fips_name",
+  "counts": {
+    "study": 803537,
+    "fireworks": 7467,
+    "fireworks_missing_fips": 1490
+  },
+  "fireworks_profile": {
+    "rows": 7467,
+    "unique_fod_ids": 7467,
+    "missing_dates": 0,
+    "missing_sizes": 0,
+    "nonpositive_sizes": 0,
+    "missing_fips": 1490,
+    "invalid_nonblank_fips": 0
+  },
+  "ca_profile": {
+    "rows": 100,
+    "unique_fod_ids": 100,
+    "missing_dates": 0,
+    "missing_sizes": 0,
+    "nonpositive_sizes": 0,
+    "missing_fips": 0,
+    "invalid_nonblank_fips": 0
+  },
+  "fireworks_first100_profile": {
+    "rows": 100,
+    "unique_fod_ids": 100,
+    "missing_dates": 0,
+    "missing_sizes": 0,
+    "nonpositive_sizes": 0,
+    "missing_fips": 70,
+    "invalid_nonblank_fips": 0
+  },
+  "fireworks_states": 48,
+  "fireworks_valid_counties": 1028,
+  "fireworks_by_year": [
+    {
+      "fire_year": 2015,
+      "records": 680,
+      "missing_or_invalid_fips": 300,
+      "excluded_pct": 44.12
+    },
+    {
+      "fire_year": 2016,
+      "records": 857,
+      "missing_or_invalid_fips": 400,
+      "excluded_pct": 46.67
+    },
+    {
+      "fire_year": 2017,
+      "records": 1060,
+      "missing_or_invalid_fips": 456,
+      "excluded_pct": 43.02
+    },
+    {
+      "fire_year": 2018,
+      "records": 725,
+      "missing_or_invalid_fips": 168,
+      "excluded_pct": 23.17
+    },
+    {
+      "fire_year": 2019,
+      "records": 475,
+      "missing_or_invalid_fips": 138,
+      "excluded_pct": 29.05
+    },
+    {
+      "fire_year": 2020,
+      "records": 918,
+      "missing_or_invalid_fips": 28,
+      "excluded_pct": 3.05
+    },
+    {
+      "fire_year": 2021,
+      "records": 590,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "fire_year": 2022,
+      "records": 608,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "fire_year": 2023,
+      "records": 601,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "fire_year": 2024,
+      "records": 953,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    }
+  ],
+  "fireworks_by_state": [
+    {
+      "state": "AL",
+      "records": 6,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "AR",
+      "records": 6,
+      "missing_or_invalid_fips": 1,
+      "excluded_pct": 16.67
+    },
+    {
+      "state": "AZ",
+      "records": 96,
+      "missing_or_invalid_fips": 30,
+      "excluded_pct": 31.25
+    },
+    {
+      "state": "CA",
+      "records": 176,
+      "missing_or_invalid_fips": 25,
+      "excluded_pct": 14.2
+    },
+    {
+      "state": "CO",
+      "records": 621,
+      "missing_or_invalid_fips": 23,
+      "excluded_pct": 3.7
+    },
+    {
+      "state": "CT",
+      "records": 23,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "DC",
+      "records": 4,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "FL",
+      "records": 121,
+      "missing_or_invalid_fips": 1,
+      "excluded_pct": 0.83
+    },
+    {
+      "state": "GA",
+      "records": 3,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "IA",
+      "records": 2,
+      "missing_or_invalid_fips": 2,
+      "excluded_pct": 100.0
+    },
+    {
+      "state": "ID",
+      "records": 201,
+      "missing_or_invalid_fips": 21,
+      "excluded_pct": 10.45
+    },
+    {
+      "state": "IL",
+      "records": 11,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "IN",
+      "records": 13,
+      "missing_or_invalid_fips": 3,
+      "excluded_pct": 23.08
+    },
+    {
+      "state": "KS",
+      "records": 362,
+      "missing_or_invalid_fips": 3,
+      "excluded_pct": 0.83
+    },
+    {
+      "state": "KY",
+      "records": 2,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "LA",
+      "records": 12,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "MA",
+      "records": 91,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "MD",
+      "records": 9,
+      "missing_or_invalid_fips": 1,
+      "excluded_pct": 11.11
+    },
+    {
+      "state": "ME",
+      "records": 73,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "MI",
+      "records": 60,
+      "missing_or_invalid_fips": 2,
+      "excluded_pct": 3.33
+    },
+    {
+      "state": "MN",
+      "records": 154,
+      "missing_or_invalid_fips": 15,
+      "excluded_pct": 9.74
+    },
+    {
+      "state": "MO",
+      "records": 102,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "MS",
+      "records": 21,
+      "missing_or_invalid_fips": 2,
+      "excluded_pct": 9.52
+    },
+    {
+      "state": "MT",
+      "records": 845,
+      "missing_or_invalid_fips": 384,
+      "excluded_pct": 45.44
+    },
+    {
+      "state": "NC",
+      "records": 306,
+      "missing_or_invalid_fips": 2,
+      "excluded_pct": 0.65
+    },
+    {
+      "state": "ND",
+      "records": 376,
+      "missing_or_invalid_fips": 165,
+      "excluded_pct": 43.88
+    },
+    {
+      "state": "NE",
+      "records": 72,
+      "missing_or_invalid_fips": 11,
+      "excluded_pct": 15.28
+    },
+    {
+      "state": "NH",
+      "records": 11,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "NJ",
+      "records": 101,
+      "missing_or_invalid_fips": 1,
+      "excluded_pct": 0.99
+    },
+    {
+      "state": "NM",
+      "records": 83,
+      "missing_or_invalid_fips": 21,
+      "excluded_pct": 25.3
+    },
+    {
+      "state": "NV",
+      "records": 266,
+      "missing_or_invalid_fips": 9,
+      "excluded_pct": 3.38
+    },
+    {
+      "state": "NY",
+      "records": 103,
+      "missing_or_invalid_fips": 1,
+      "excluded_pct": 0.97
+    },
+    {
+      "state": "OH",
+      "records": 15,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "OK",
+      "records": 68,
+      "missing_or_invalid_fips": 26,
+      "excluded_pct": 38.24
+    },
+    {
+      "state": "OR",
+      "records": 147,
+      "missing_or_invalid_fips": 61,
+      "excluded_pct": 41.5
+    },
+    {
+      "state": "PA",
+      "records": 104,
+      "missing_or_invalid_fips": 1,
+      "excluded_pct": 0.96
+    },
+    {
+      "state": "RI",
+      "records": 2,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "SC",
+      "records": 102,
+      "missing_or_invalid_fips": 1,
+      "excluded_pct": 0.98
+    },
+    {
+      "state": "SD",
+      "records": 997,
+      "missing_or_invalid_fips": 493,
+      "excluded_pct": 49.45
+    },
+    {
+      "state": "TN",
+      "records": 31,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "TX",
+      "records": 34,
+      "missing_or_invalid_fips": 4,
+      "excluded_pct": 11.76
+    },
+    {
+      "state": "UT",
+      "records": 139,
+      "missing_or_invalid_fips": 10,
+      "excluded_pct": 7.19
+    },
+    {
+      "state": "VA",
+      "records": 12,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "VT",
+      "records": 2,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "WA",
+      "records": 441,
+      "missing_or_invalid_fips": 151,
+      "excluded_pct": 34.24
+    },
+    {
+      "state": "WI",
+      "records": 243,
+      "missing_or_invalid_fips": 1,
+      "excluded_pct": 0.41
+    },
+    {
+      "state": "WV",
+      "records": 232,
+      "missing_or_invalid_fips": 0,
+      "excluded_pct": 0.0
+    },
+    {
+      "state": "WY",
+      "records": 566,
+      "missing_or_invalid_fips": 19,
+      "excluded_pct": 3.36
+    }
+  ],
+  "ca_drought": {
+    "rows": 580,
+    "counties": 58,
+    "assessments": 10,
+    "first_date": "2024-05-28",
+    "last_date": "2024-07-30",
+    "duplicate_keys": 0,
+    "missing_county_assessment_keys": 0,
+    "missing_cells": 0,
+    "invalid_percent_rows": 0,
+    "nonmonotonic_rows": 0,
+    "nonweekly_intervals": 0
+  },
+  "modoc_drought": {
+    "rows": 523,
+    "counties": 1,
+    "assessments": 523,
+    "first_date": "2014-12-30",
+    "last_date": "2024-12-31",
+    "duplicate_keys": 0,
+    "missing_county_assessment_keys": 0,
+    "missing_cells": 0,
+    "invalid_percent_rows": 0,
+    "nonmonotonic_rows": 0,
+    "nonweekly_intervals": 0
+  },
+  "drought_panel": {
+    "rows": 66880,
+    "counties": 418,
+    "assessments": 160,
+    "first_date": "2014-12-30",
+    "last_date": "2024-12-31",
+    "duplicate_keys": 0,
+    "missing_county_assessment_keys": 0,
+    "missing_cells": 0,
+    "invalid_percent_rows": 0,
+    "nonmonotonic_rows": 0,
+    "nonweekly_intervals": 2
+  },
+  "drought_panel_note": "The two nonweekly intervals are intentional gaps between the selected years 2015, 2020 and 2024; each state-year extract is also checked separately.",
+  "join_panel": {
+    "states": [
+      "CA",
+      "TX",
+      "FL",
+      "WA"
+    ],
+    "years": [
+      2015,
+      2020,
+      2024
+    ],
+    "records": 280,
+    "counties": 86,
+    "statuses": {
+      "matched": 214,
+      "missing_fips": 66
+    },
+    "by_state_year": [
+      {
+        "state": "CA",
+        "year": 2015,
+        "fires": 39,
+        "missing_or_invalid_fips": 15,
+        "eligible": 24,
+        "matched": 24,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 61.54,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "CA",
+        "year": 2020,
+        "fires": 28,
+        "missing_or_invalid_fips": 0,
+        "eligible": 28,
+        "matched": 28,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 100.0,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "CA",
+        "year": 2024,
+        "fires": 30,
+        "missing_or_invalid_fips": 0,
+        "eligible": 30,
+        "matched": 30,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 100.0,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "TX",
+        "year": 2015,
+        "fires": 1,
+        "missing_or_invalid_fips": 1,
+        "eligible": 0,
+        "matched": 0,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 0.0,
+        "matched_pct_eligible": null
+      },
+      {
+        "state": "TX",
+        "year": 2020,
+        "fires": 11,
+        "missing_or_invalid_fips": 0,
+        "eligible": 11,
+        "matched": 11,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 100.0,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "TX",
+        "year": 2024,
+        "fires": 4,
+        "missing_or_invalid_fips": 0,
+        "eligible": 4,
+        "matched": 4,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 100.0,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "FL",
+        "year": 2015,
+        "fires": 12,
+        "missing_or_invalid_fips": 1,
+        "eligible": 11,
+        "matched": 11,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 91.67,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "FL",
+        "year": 2020,
+        "fires": 12,
+        "missing_or_invalid_fips": 0,
+        "eligible": 12,
+        "matched": 12,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 100.0,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "FL",
+        "year": 2024,
+        "fires": 11,
+        "missing_or_invalid_fips": 0,
+        "eligible": 11,
+        "matched": 11,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 100.0,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "WA",
+        "year": 2015,
+        "fires": 80,
+        "missing_or_invalid_fips": 49,
+        "eligible": 31,
+        "matched": 31,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 38.75,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "WA",
+        "year": 2020,
+        "fires": 13,
+        "missing_or_invalid_fips": 0,
+        "eligible": 13,
+        "matched": 13,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 100.0,
+        "matched_pct_eligible": 100.0
+      },
+      {
+        "state": "WA",
+        "year": 2024,
+        "fires": 39,
+        "missing_or_invalid_fips": 0,
+        "eligible": 39,
+        "matched": 39,
+        "unmatched_valid_fips": 0,
+        "matched_pct_all": 100.0,
+        "matched_pct_eligible": 100.0
+      }
+    ]
+  },
+  "noaa": {
+    "station_metadata": "USW00023232  38.5067 -121.4961    5.8 CA SACRAMENTO AP ASOS                     72483",
+    "selected_raw_lines": 480,
+    "station_days": 3653,
+    "missing_by_variable": {
+      "TMAX": 0,
+      "TMIN": 0,
+      "PRCP": 3,
+      "AWND": 3
+    },
+    "quality_flagged_by_variable": {
+      "TMAX": 0,
+      "TMIN": 0,
+      "PRCP": 0,
+      "AWND": 0
+    },
+    "trace_precipitation": 172,
+    "version": "The current version of GHCN Daily is 3.35-upd-2026102717 (i.e, an update that started at 2026102717 [yyyymmddhh] UTC; yyyy=year; mm=month; dd=day; hh=hour),\ncreated by appending recently available data updates to the last fully reprocessed version: 3.35-por-2026102323."
+  }
+}

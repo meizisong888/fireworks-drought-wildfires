@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore when and where fireworks wildfires were reported, and what county-level drought comparisons can tell us. CS 5764 final dashboard.">
+  <meta name="theme-color" content="#172e38">
+  <title>Fireworks, Drought, and Wildfires | CS 5764</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/vendor/d3.v7.9.0.min.js" defer></script>
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#explore">Skip to the dashboard</a>
+  <header class="site-header">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✳</span> THE JULY PATTERN <span class="course">CS 5764</span></a>
+    <nav aria-label="Main navigation"><a href="#timing">Timing</a><a href="#places">Places</a><a href="#drought">Drought</a><a href="#methods">Methods & data</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">A week in the calendar. Half the reported fires.</p>
+        <h1 id="page-title">Fireworks, Drought,<br>and Wildfires</h1>
+        <p class="lede">About <strong>52%</strong> of fires reported as fireworks-caused were discovered <strong>July 1–7.</strong></p>
+        <p class="scope">Full-study finding · 2015–2024 · Contiguous U.S. + DC, excluding WV and NY due to flagged cause-timing anomalies.</p>
+        <p class="boundary">Reported fires are not a measure of risk. Agencies differ in small-fire reporting and cause assignment; systems changed in 2020–2021. Discovery date is not ignition time.</p>
+      </div>
+      <figure class="hero-figure">
+        <div class="figure-overline"><span>THE HOLIDAY CONCENTRATION</span><span>Full study · fixed context</span></div>
+        <div class="headline-stat"><strong>52<span>%</span></strong><p><b>3,707 of 7,132</b><br>reported fireworks fires<br>in just seven calendar days</p></div>
+        <div id="hero-chart" class="chart" aria-label="Full-study fires per calendar day in three equal seven-day windows"><p class="loading">Loading the comparison…</p></div>
+        <figcaption>Compare equal 7-day windows. Bars show fires per calendar day, averaged over 10 years. WV/NY excluded; all fire sizes.</figcaption>
+      </figure>
+    </section>
+    <div class="project-line"><span>Xiangxin Tang · Meizi Song · Ziliang Chen</span><span>Data through 2024 <span aria-hidden="true">/</span> FPA-FOD 7th edition · June 2026</span></div>
+    <div id="load-status" class="status" role="status">Loading the local data snapshot…</div>
+    <noscript><p class="error">JavaScript is required to use this dashboard. The methods below remain readable.</p></noscript>
+
+    <section id="explore" class="explore" aria-labelledby="explore-heading">
+      <div class="explore-heading"><div><p class="eyebrow">Explore your state</p><h2 id="explore-heading">When, where, and under what conditions?</h2></div><button id="reset" type="button">↺ Reset view</button></div>
+      <p class="intro">Start with South Dakota, a focus state in Dana Whitcomb’s prevention-planning task. The recent period has complete reported county codes. Choose a place, inspect its calendar, then compare counties.</p>
+      <fieldset id="filters" disabled>
+        <legend class="sr-only">Shared dashboard filters</legend>
+        <div class="filter-grid">
+          <label>State<select id="state"></select></label>
+          <label>Discovery year(s)<select id="period"><option value="recent">2021–2024 · complete county codes</option><option value="full">2015–2024 · full study</option></select></label>
+          <label>Minimum fire size<select id="size"><option value="0">All reported sizes</option><option value="1">At least 0.25 acre</option><option value="2">At least 1 acre</option><option value="3">At least 10 acres</option></select></label>
+          <label class="check-label"><input id="include-anomalies" type="checkbox">Include WV & NY<br><span>Flagged cause timing</span></label>
+        </div>
+      </fieldset>
+      <div class="filter-footer"><p id="filter-status" aria-live="polite"></p><button id="share" class="text-button" type="button">Copy link to this view ↗</button></div>
+      <p class="micro">State and years are shared. Minimum size applies to timing and geography; the drought model uses all sizes. County selection is local to geography and its record table.</p>
+      <p id="anomaly-warning" class="notice" hidden></p>
+    </section>
+
+    <section id="timing" class="panel" aria-labelledby="timing-title">
+      <div class="section-heading"><div><p class="eyebrow"><span class="section-number">01</span> Find the timing</p><h2 id="timing-title">A closer look at the calendar</h2></div><button class="export-button" data-chart="timing-chart" type="button">Export PNG ↓</button></div>
+      <div class="section-toolbar"><div class="segmented" role="group" aria-label="Calendar view"><button data-time="july" aria-pressed="true">Around July 4</button><button data-time="year" aria-pressed="false">Full calendar</button><button data-time="newyear" aria-pressed="false">New Year</button></div><p class="chart-scope" id="time-scope"></p></div>
+      <div class="stats" id="time-stats"></div>
+      <div class="legend"><span><i class="swatch orange"></i>July 4</span><span><i class="swatch pale"></i>July 1–7 window</span><span><i class="swatch navy"></i>Other discovery dates</span></div>
+      <div id="timing-chart" class="chart main-chart"></div>
+      <p id="timing-takeaway" class="takeaway"></p>
+      <p id="timing-note" class="chart-note"></p>
+      <details class="data-details"><summary>See yearly counts and the comparison denominator</summary><div id="year-table" class="table-scroll"></div><p class="chart-note">Each week is 7 days. Ratio = July 1–7 daily average ÷ the combined June 24–30 and July 8–14 daily average. Small baselines (&lt;10 neighbouring-week fires) are flagged. The 2020/2021 reporting change prevents a simple trend interpretation.</p></details>
+    </section>
+
+    <section id="places" class="panel" aria-labelledby="places-title">
+      <div class="section-heading"><div><p class="eyebrow"><span class="section-number">02</span> Put the counts in context</p><h2 id="places-title">Where were fires reported?</h2></div><button class="export-button" data-chart="geo-chart" type="button">Export PNG ↓</button></div>
+      <div class="section-toolbar wrap"><div class="segmented" role="group" aria-label="Geographic view"><button data-geo="counties" aria-pressed="true">Within the state</button><button data-geo="states" aria-pressed="false">Compare states</button></div><div class="inline-controls"><label>Window<select id="geo-window"><option value="july">July 1–7</option><option value="all">Full calendar year</option></select></label><label>Metric<select id="geo-metric"></select></label></div></div>
+      <p id="geo-scope" class="chart-scope"></p>
+      <div id="county-controls" class="county-controls"><label class="check-label"><input id="include-placed" type="checkbox" checked>Include coordinate-placed counties <span>(2024 boundaries; original codes take priority)</span></label><label>Inspect a county<select id="county"></select></label></div>
+      <p id="geo-coverage" class="notice"></p>
+      <div id="geo-chart" class="chart geo-chart"></div>
+      <p id="geo-takeaway" class="takeaway"></p>
+      <p id="geo-note" class="chart-note"></p>
+      <div id="county-detail" class="county-detail"><h3 id="county-title"></h3><p id="county-summary"></p><div id="county-year-chart" class="chart"></div><div id="county-history" class="table-scroll"></div></div>
+      <details id="records-details" class="data-details"><summary>Inspect and download matching fire records</summary><p id="record-scope"></p><button id="download-records" type="button" disabled>Download matching CSV ↓</button><div id="record-table" class="table-scroll"></div><p class="chart-note">Records are loaded only for the selected state. CSV includes every matching row, record ID, date, acres, county provenance, reporting agency/unit, and possible-duplicate flag. CSV numeric precision is retained; the table rounds acres for readability.</p></details>
+    </section>
+
+    <section id="drought" class="panel" aria-labelledby="drought-title">
+      <div class="section-heading"><div><p class="eyebrow"><span class="section-number">03</span> Check the drought story</p><h2 id="drought-title">A county compared with itself</h2></div><button class="export-button" data-chart="drought-chart" type="button">Export PNG ↓</button></div>
+      <p class="intro">Does a county report more July 1–7 fireworks fires in its drier years? The final analysis compares each county with itself and adjusts for differences between years within each state.</p>
+      <p class="notice"><strong>Full-study finding, 2015–2024:</strong> no consistent drought association was detected across nine states after county and year adjustment. This does not show that drought has no effect. The 2021–2024 sensitivity analysis differs.</p>
+      <p id="drought-scope" class="chart-scope"></p>
+      <div id="drought-chart" class="chart"></div>
+      <p id="drought-takeaway" class="takeaway"></p>
+      <div id="drought-sample" class="sample-grid"></div>
+      <p class="chart-note"><strong>Dry year:</strong> at least 50% of county area in moderate drought or worse (USDM D1+) in the latest Tuesday assessment on or before July 4, 0–6 days earlier. Dot = adjusted difference in reported fires per county-year; line = 95% county-cluster bootstrap interval (500 resamples). Crossing zero leaves both directions plausible.</p>
+      <p class="boundary">Coverage: CA, CO, FL, MT, ND, SD, TX, WA, WY only. County-wide drought is not daily fire weather. Fireworks use, burn bans and restrictions are unmeasured; reporting practices may still confound comparisons. These results cannot establish causation or whether a ban worked.</p>
+      <details class="data-details"><summary>Why the drought comparison changed</summary><p>The early four-state, three-year county-week comparison mixed different states and years and was withdrawn. Part E added nine states over ten years, coordinate placement, and county-year comparisons. South Dakota looked positive before year adjustment; that result did not hold after adjustment. In 2021–2024, CO is positive and FL negative; CA is not estimable because its dry status varies only by year. Two of 17 estimable tests exclude zero, with no correction for multiple comparisons.</p><div id="model-table" class="table-scroll"></div><p>Full-period models use reported counties plus same-state coordinate placements. Recent models use reported counties only. Unknown counties are excluded from these models and counted beside each result. Zero outcomes are inserted only in county-years with an observed drought assessment.</p></details>
+    </section>
+
+    <section id="methods" class="methods" aria-labelledby="methods-title">
+      <p class="eyebrow"><span class="section-number">04</span> Know what the data can say</p><h2 id="methods-title">Sources, definitions, and limits</h2>
+      <div class="method-grid">
+        <article><h3>Reported fires, through 2024</h3><p><a href="https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0" target="_blank" rel="noreferrer">USFS Fire Program Analysis Fire-Occurrence Database</a>, 7th edition (June 2026). The supplied November 2026 snapshot contains 7,467 fireworks-coded records in 48 contiguous states + DC, 2015–2024, and 803,537 all-cause records in aggregated tables.</p><p>One count is one unique FOD record, not a verified ignition. Dates are discovery calendar dates decoded in UTC. Possible cross-system duplicates are flagged, retained, and available in the CSV; dropping candidate pairs changed the July share only slightly in the notebook.</p></article>
+        <article><h3>Drought, in nine states</h3><p><a href="https://droughtmonitor.unl.edu/DmData/DataDownload.aspx" target="_blank" rel="noreferrer">U.S. Drought Monitor county statistics</a>: 355,640 unique county-weeks; 680 counties; 2015–2024 downloads for CA, CO, FL, MT, ND, SD, TX, WA, WY. Weekly Tuesday assessments are retrospective, not a live warning system.</p><p>Duplicate year-boundary rows were checked for equality before removal. The one cumulative-order anomaly (Baca County, June 5, 2018) is preserved in the source and does not enter the July 4 model. The complete panel has 6,800 county-years.</p></article>
+        <article><h3>Fairer units, still not risk</h3><p>State population rates use <a href="https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv" target="_blank" rel="noreferrer">Census Vintage 2024 population estimates</a>, averaged over 2020–2024. Land area comes from the <a href="https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip" target="_blank" rel="noreferrer">2024 Gazetteer</a>.</p><p>Rates = selected reported fires ÷ number of selected years ÷ fixed population × 100,000, or ÷ land square miles × 1,000. The fixed denominator is explicit even for 2015–2019. County views use counts and sample sizes to avoid unstable small-population rates. There is no denominator for fireworks use.</p></article>
+        <article><h3>Missing places are not zero</h3><p>1,490 records lacked reported FIPS; Part E placed 1,472 within their reported state using coordinates and <a href="https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip" target="_blank" rel="noreferrer">2024 Census county boundaries</a>. The placement check agreed with 98.0% of the 5,977 reported county codes. Eighteen remain unplaced.</p><p>Reported FIPS takes priority; placement can be excluded. Unknown counties remain in state totals. The county median includes the full Census list, including no-record counties. Connecticut’s historic counties do not match 2024 planning regions, so its county median is unavailable.</p></article>
+      </div>
+      <details open><summary>Interpretation guardrails</summary><ul><li>WV/NY are excluded by default due to unconfirmed cause-timing anomalies, not proven miscoding. The full-study headline stays fixed at 52.0%; all-record sensitivity is 49.7%. Among fires ≥1 acre, the same WV/NY-excluded share is 44.3%.</li><li>Acres are summed final reported fire sizes, often rounded estimates. Counts and acres answer different questions. A few large fires dominate acreage; no stable “7% of acres” headline is used. Acre totals retain all selected source records, including Arizona’s 2017 Sawmill record (46,991 acres), identified in the project as an exploding-target event coded as fireworks.</li><li>BIA = Bureau of Indian Affairs; TRIBE = tribal agency; ST/C&L = state/county/local; FS = Forest Service; BLM = Bureau of Land Management. The reporting agency identifies the report’s source, not land jurisdiction, blame, or who should patrol. South Dakota’s counts reflect a particularly large BIA reporting contribution.</li><li>A recorded zero is not proof that no fire happened. A missing drought model or a non-estimable coefficient is displayed as unavailable, never zero. Annual changes are changes in reported fires, not evidence of a real trend.</li><li>No policy, ban, restriction, sales, or daily fire-weather model is available. This dashboard supports descriptive exploration; it cannot estimate policy effectiveness, predict current danger, or recommend staffing dates.</li></ul></details>
+      <details><summary>Project evidence and reproducibility</summary><p>Content follows the final notebook, especially Part E (E1–E5), <code>personas/personas.md</code>, the three rounds of LLM persona transcripts, and <code>request_register.csv</code>, <code>revisions_round3.csv</code>, and <code>robustness_matrix.csv</code>. These are simulated stakeholder reviews, not human user testing.</p><p>The separate Step 3 requirements document mentioned in the source README was not supplied. Acceptance criteria in IMPLEMENTATION_NOTES.md are explicitly derived from the supplied records and the implementation brief.</p><p>Run <code>python scripts/build_dashboard_data.py</code> from the repository root to rebuild local aggregates. Original analysis and downloads are preserved. The site fetches only its bundled files; the source links above are optional references.</p></details>
+    </section>
+  </main>
+  <footer><p>Fireworks, Drought, and Wildfires</p><p>CS 5764 · Xiangxin Tang, Meizi Song, Ziliang Chen</p><a href="#top">Back to the finding ↑</a></footer>
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

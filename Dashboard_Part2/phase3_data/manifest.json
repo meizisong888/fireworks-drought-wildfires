@@ -1,0 +1,2225 @@
+[
+  {
+    "file": "raw/forest_layer.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0?f=pjson",
+    "retrieved_utc": "2026-11-11T00:17:45.209609+00:00",
+    "http_status": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "bytes": 39134,
+    "sha256": "4d23f31c2fd56ff9ae1ec2afaf0235447a0b43fff58c8c162b7bb8a425231036"
+  },
+  {
+    "file": "raw/count_fireworks.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+IN+%28%27AL%27%2C%27AZ%27%2C%27AR%27%2C%27CA%27%2C%27CO%27%2C%27CT%27%2C%27DE%27%2C%27DC%27%2C%27FL%27%2C%27GA%27%2C%27ID%27%2C%27IL%27%2C%27IN%27%2C%27IA%27%2C%27KS%27%2C%27KY%27%2C%27LA%27%2C%27ME%27%2C%27MD%27%2C%27MA%27%2C%27MI%27%2C%27MN%27%2C%27MS%27%2C%27MO%27%2C%27MT%27%2C%27NE%27%2C%27NV%27%2C%27NH%27%2C%27NJ%27%2C%27NM%27%2C%27NY%27%2C%27NC%27%2C%27ND%27%2C%27OH%27%2C%27OK%27%2C%27OR%27%2C%27PA%27%2C%27RI%27%2C%27SC%27%2C%27SD%27%2C%27TN%27%2C%27TX%27%2C%27UT%27%2C%27VT%27%2C%27VA%27%2C%27WA%27%2C%27WV%27%2C%27WI%27%2C%27WY%27%29+AND+nwcg_general_cause+%3D+%27Fireworks%27&returnCountOnly=true",
+    "retrieved_utc": "2026-11-11T00:17:54.435355+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 14,
+    "sha256": "adb86416bc511b1aecc4d29d2c9eb76d8411e575a0d32b500adb3b5e29f3e3ae"
+  },
+  {
+    "file": "raw/fireworks_full_0.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+IN+%28%27AL%27%2C%27AZ%27%2C%27AR%27%2C%27CA%27%2C%27CO%27%2C%27CT%27%2C%27DE%27%2C%27DC%27%2C%27FL%27%2C%27GA%27%2C%27ID%27%2C%27IL%27%2C%27IN%27%2C%27IA%27%2C%27KS%27%2C%27KY%27%2C%27LA%27%2C%27ME%27%2C%27MD%27%2C%27MA%27%2C%27MI%27%2C%27MN%27%2C%27MS%27%2C%27MO%27%2C%27MT%27%2C%27NE%27%2C%27NV%27%2C%27NH%27%2C%27NJ%27%2C%27NM%27%2C%27NY%27%2C%27NC%27%2C%27ND%27%2C%27OH%27%2C%27OK%27%2C%27OR%27%2C%27PA%27%2C%27RI%27%2C%27SC%27%2C%27SD%27%2C%27TN%27%2C%27TX%27%2C%27UT%27%2C%27VT%27%2C%27VA%27%2C%27WA%27%2C%27WV%27%2C%27WI%27%2C%27WY%27%29+AND+nwcg_general_cause+%3D+%27Fireworks%27&outFields=objectid%2Cfod_id%2Cfpa_id%2Csource_system_type%2Csource_system%2Cnwcg_reporting_agency%2Cnwcg_reporting_unit_id%2Cnwcg_reporting_unit_name%2Cfire_name%2Cfire_year%2Cdiscovery_date%2Cdiscovery_doy%2Cnwcg_cause_classification%2Cnwcg_general_cause%2Cfire_size%2Cfire_size_class%2Clatitude%2Clongitude%2Cowner_descr%2Cstate%2Ccounty%2Cfips_code%2Cfips_name&returnGeometry=false&orderByFields=objectid+ASC&resultOffset=0&resultRecordCount=2000",
+    "retrieved_utc": "2026-11-11T00:17:56.415576+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 1177340,
+    "sha256": "c70aad9fb844e6b2597b5495d8e2e1de2bfbd1411320f6548859423a7a458d73"
+  },
+  {
+    "file": "raw/fireworks_full_2000.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+IN+%28%27AL%27%2C%27AZ%27%2C%27AR%27%2C%27CA%27%2C%27CO%27%2C%27CT%27%2C%27DE%27%2C%27DC%27%2C%27FL%27%2C%27GA%27%2C%27ID%27%2C%27IL%27%2C%27IN%27%2C%27IA%27%2C%27KS%27%2C%27KY%27%2C%27LA%27%2C%27ME%27%2C%27MD%27%2C%27MA%27%2C%27MI%27%2C%27MN%27%2C%27MS%27%2C%27MO%27%2C%27MT%27%2C%27NE%27%2C%27NV%27%2C%27NH%27%2C%27NJ%27%2C%27NM%27%2C%27NY%27%2C%27NC%27%2C%27ND%27%2C%27OH%27%2C%27OK%27%2C%27OR%27%2C%27PA%27%2C%27RI%27%2C%27SC%27%2C%27SD%27%2C%27TN%27%2C%27TX%27%2C%27UT%27%2C%27VT%27%2C%27VA%27%2C%27WA%27%2C%27WV%27%2C%27WI%27%2C%27WY%27%29+AND+nwcg_general_cause+%3D+%27Fireworks%27&outFields=objectid%2Cfod_id%2Cfpa_id%2Csource_system_type%2Csource_system%2Cnwcg_reporting_agency%2Cnwcg_reporting_unit_id%2Cnwcg_reporting_unit_name%2Cfire_name%2Cfire_year%2Cdiscovery_date%2Cdiscovery_doy%2Cnwcg_cause_classification%2Cnwcg_general_cause%2Cfire_size%2Cfire_size_class%2Clatitude%2Clongitude%2Cowner_descr%2Cstate%2Ccounty%2Cfips_code%2Cfips_name&returnGeometry=false&orderByFields=objectid+ASC&resultOffset=2000&resultRecordCount=2000",
+    "retrieved_utc": "2026-11-11T00:17:58.800509+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 1229861,
+    "sha256": "6c04ba57c941e3298c2fcb66ae66f00ad04ce481eccda6665d7e05565cf6598e"
+  },
+  {
+    "file": "raw/fireworks_full_4000.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+IN+%28%27AL%27%2C%27AZ%27%2C%27AR%27%2C%27CA%27%2C%27CO%27%2C%27CT%27%2C%27DE%27%2C%27DC%27%2C%27FL%27%2C%27GA%27%2C%27ID%27%2C%27IL%27%2C%27IN%27%2C%27IA%27%2C%27KS%27%2C%27KY%27%2C%27LA%27%2C%27ME%27%2C%27MD%27%2C%27MA%27%2C%27MI%27%2C%27MN%27%2C%27MS%27%2C%27MO%27%2C%27MT%27%2C%27NE%27%2C%27NV%27%2C%27NH%27%2C%27NJ%27%2C%27NM%27%2C%27NY%27%2C%27NC%27%2C%27ND%27%2C%27OH%27%2C%27OK%27%2C%27OR%27%2C%27PA%27%2C%27RI%27%2C%27SC%27%2C%27SD%27%2C%27TN%27%2C%27TX%27%2C%27UT%27%2C%27VT%27%2C%27VA%27%2C%27WA%27%2C%27WV%27%2C%27WI%27%2C%27WY%27%29+AND+nwcg_general_cause+%3D+%27Fireworks%27&outFields=objectid%2Cfod_id%2Cfpa_id%2Csource_system_type%2Csource_system%2Cnwcg_reporting_agency%2Cnwcg_reporting_unit_id%2Cnwcg_reporting_unit_name%2Cfire_name%2Cfire_year%2Cdiscovery_date%2Cdiscovery_doy%2Cnwcg_cause_classification%2Cnwcg_general_cause%2Cfire_size%2Cfire_size_class%2Clatitude%2Clongitude%2Cowner_descr%2Cstate%2Ccounty%2Cfips_code%2Cfips_name&returnGeometry=false&orderByFields=objectid+ASC&resultOffset=4000&resultRecordCount=2000",
+    "retrieved_utc": "2026-11-11T00:18:00.892027+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 1253407,
+    "sha256": "d44612cb431f07f6929d23101a29ff5c0c2dd1ffbc95e8a6ef2d77daceebb81d"
+  },
+  {
+    "file": "raw/fireworks_full_6000.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+IN+%28%27AL%27%2C%27AZ%27%2C%27AR%27%2C%27CA%27%2C%27CO%27%2C%27CT%27%2C%27DE%27%2C%27DC%27%2C%27FL%27%2C%27GA%27%2C%27ID%27%2C%27IL%27%2C%27IN%27%2C%27IA%27%2C%27KS%27%2C%27KY%27%2C%27LA%27%2C%27ME%27%2C%27MD%27%2C%27MA%27%2C%27MI%27%2C%27MN%27%2C%27MS%27%2C%27MO%27%2C%27MT%27%2C%27NE%27%2C%27NV%27%2C%27NH%27%2C%27NJ%27%2C%27NM%27%2C%27NY%27%2C%27NC%27%2C%27ND%27%2C%27OH%27%2C%27OK%27%2C%27OR%27%2C%27PA%27%2C%27RI%27%2C%27SC%27%2C%27SD%27%2C%27TN%27%2C%27TX%27%2C%27UT%27%2C%27VT%27%2C%27VA%27%2C%27WA%27%2C%27WV%27%2C%27WI%27%2C%27WY%27%29+AND+nwcg_general_cause+%3D+%27Fireworks%27&outFields=objectid%2Cfod_id%2Cfpa_id%2Csource_system_type%2Csource_system%2Cnwcg_reporting_agency%2Cnwcg_reporting_unit_id%2Cnwcg_reporting_unit_name%2Cfire_name%2Cfire_year%2Cdiscovery_date%2Cdiscovery_doy%2Cnwcg_cause_classification%2Cnwcg_general_cause%2Cfire_size%2Cfire_size_class%2Clatitude%2Clongitude%2Cowner_descr%2Cstate%2Ccounty%2Cfips_code%2Cfips_name&returnGeometry=false&orderByFields=objectid+ASC&resultOffset=6000&resultRecordCount=2000",
+    "retrieved_utc": "2026-11-11T00:18:03.137180+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 917128,
+    "sha256": "f157ee9be54769c7419b1344737367f0897fb3642719aa0817c4357406716c19"
+  },
+  {
+    "file": "raw/allcause_cause_AL.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27AL%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:05.078042+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 9901,
+    "sha256": "4ccfba3ad4c28abb3e2a5379525fb022faa8e314b386206425df8f85c3d61971"
+  },
+  {
+    "file": "raw/allcause_doy_AL_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27AL%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:05.915832+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 77147,
+    "sha256": "c1d225c020026549ed89f2679b1a66b2476a4536bdcddb46c86a03b3ed36c1a4"
+  },
+  {
+    "file": "raw/allcause_doy_AL_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27AL%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:06.754842+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 71660,
+    "sha256": "92b89bd689f27b7ca1591d2fea51559d63fbfcc845ebee681c72cc09a5321aef"
+  },
+  {
+    "file": "raw/allcause_cause_AZ.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27AZ%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:08.606376+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11504,
+    "sha256": "ad968bfa91f060250923b869c22e4032cc35a105c71eaf335b622e4782cfcd13"
+  },
+  {
+    "file": "raw/allcause_doy_AZ_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27AZ%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:09.475408+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 106098,
+    "sha256": "b8564a8d772e86c522196f25336028d4c63f9fb895a8b1a431419a8614e0a966"
+  },
+  {
+    "file": "raw/allcause_doy_AZ_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27AZ%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:10.374401+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 95515,
+    "sha256": "53215db85dff97ec948648d95e14b63289a46e42431db4c6691734bd8f4d04df"
+  },
+  {
+    "file": "raw/allcause_cause_AR.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27AR%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:12.096802+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 8961,
+    "sha256": "64f2ee89be47dc64106fd063ad295e0369540675fe22b9a26ef6ec602bf80532"
+  },
+  {
+    "file": "raw/allcause_doy_AR_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27AR%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:12.892039+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 62932,
+    "sha256": "57b1b3845c53a42d90ac6fa3fba86be78d186f9f1647818623b75a0f395baa30"
+  },
+  {
+    "file": "raw/allcause_doy_AR_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27AR%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:13.717828+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 65989,
+    "sha256": "7e8f7611ad5217d201ba671e691e519d4e640e61915644dc9fc27d8eeb9e3748"
+  },
+  {
+    "file": "raw/allcause_cause_CA.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27CA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:15.564125+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11718,
+    "sha256": "f073df2050dc76455ad2f66295d2f71e99118b80b0cbbf742123c1e789d6ca50"
+  },
+  {
+    "file": "raw/allcause_doy_CA_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27CA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:16.434092+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 108334,
+    "sha256": "38a26cbc5048c24eca6c4787fc5eb502285c0e6e98e2e7e79322cdee5877eb1e"
+  },
+  {
+    "file": "raw/allcause_doy_CA_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27CA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:17.314833+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 108438,
+    "sha256": "acf8d0ae39e8c2c39c6f374abb8d454c2a97d0f28d6b9b247d950f4fa8d40ca6"
+  },
+  {
+    "file": "raw/allcause_cause_CO.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27CO%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:19.221821+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11725,
+    "sha256": "b6393d26d5da312f9262a1a168863c9caa3c2f8b7c320aed6fced7ec9596a357"
+  },
+  {
+    "file": "raw/allcause_doy_CO_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27CO%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:20.092830+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 105368,
+    "sha256": "abaeabba905a6f176c7dbbdd5e30553a732f2100ec41f621d8fb4419cc1c402d"
+  },
+  {
+    "file": "raw/allcause_doy_CO_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27CO%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:20.966358+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 107998,
+    "sha256": "83840c4986d86ee83b28f85d61e89d170bf9ac0d14a70ae0e4638fcdcefa3588"
+  },
+  {
+    "file": "raw/allcause_cause_CT.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27CT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:22.929188+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 8804,
+    "sha256": "f605518a6a4d8f172d6541d027ac35cbc59423f67d080db377c72b513e7a3c17"
+  },
+  {
+    "file": "raw/allcause_doy_CT_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27CT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:23.735655+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 37951,
+    "sha256": "5a9a5c5a6ceb9ddda21d05dc50bef05b36811aaede38eff78c9c6fbfc954ad55"
+  },
+  {
+    "file": "raw/allcause_doy_CT_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27CT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:24.605636+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 49934,
+    "sha256": "7de476ddcb9e67858ae09f291ac7f3f0dd70844c3a1fbd9c8c2935b6e89dc483"
+  },
+  {
+    "file": "raw/allcause_cause_DE.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27DE%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:26.403817+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 2369,
+    "sha256": "5a1a0e5b2206f1ec389432d0e779dd5c5ffc710354f5627f9fccab8620d297b0"
+  },
+  {
+    "file": "raw/allcause_doy_DE_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27DE%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:27.182841+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 2373,
+    "sha256": "273843639a02d28f7224113c06c96ed2491f7559bc977c8a1f2ebcf5ad34d3e0"
+  },
+  {
+    "file": "raw/allcause_doy_DE_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27DE%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:27.968621+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 699,
+    "sha256": "ffa5f3c52adb9f3acccb951abd70d429e39686d59877e7a283b78fdf55c991c7"
+  },
+  {
+    "file": "raw/allcause_cause_DC.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27DC%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:30.079323+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 2641,
+    "sha256": "58c58f13fa276e44adedf056533d8e04e0bb453dbca021add159fcaa1467cfd9"
+  },
+  {
+    "file": "raw/allcause_doy_DC_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27DC%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:30.917609+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 1476,
+    "sha256": "bf48b14dc4ad9170fad74501d11ef33705aa18bf41d4ca328dd367a7074bedfc"
+  },
+  {
+    "file": "raw/allcause_doy_DC_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27DC%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:31.750784+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 2072,
+    "sha256": "14fb5210f10df10213b9d57a835c1bccf82f0bb42045655e3c69a8c7d9af81ed"
+  },
+  {
+    "file": "raw/allcause_cause_FL.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27FL%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:33.546980+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11334,
+    "sha256": "b3a2715026ca223dac907bdb5b479e8bff0277e3fe4737892adf04d12909fb3d"
+  },
+  {
+    "file": "raw/allcause_doy_FL_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27FL%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:34.389330+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 97792,
+    "sha256": "06a434380888f77861ee51e43f09f50bfda413e5e623560424a4daa5d4efdbee"
+  },
+  {
+    "file": "raw/allcause_doy_FL_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27FL%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:35.228830+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 97699,
+    "sha256": "a300c1014ad82af417b8c7f29fc1d2b82e84994ff5187f477e85bb670dd42412"
+  },
+  {
+    "file": "raw/allcause_cause_GA.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27GA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:36.991630+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 9798,
+    "sha256": "fdeea19e12d99a37673e6703dbbbee7553cb30056203cff66d8fcb6c2a8dd10b"
+  },
+  {
+    "file": "raw/allcause_doy_GA_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27GA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:37.812683+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 93743,
+    "sha256": "6e6257e6e3822cfcd96b1475241ea900fe347fcd0da75490e3073d5548e59a4c"
+  },
+  {
+    "file": "raw/allcause_doy_GA_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27GA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:38.605218+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 89987,
+    "sha256": "29b82734585f05d5edbc04284971c661091edf91a5ca02f2d6a04ee7a6140d48"
+  },
+  {
+    "file": "raw/allcause_cause_ID.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27ID%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:40.511484+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11554,
+    "sha256": "f254f6add494ecb29f1bd7ff6ab92bf71b14c9fda327bd8e2f5383219caf81db"
+  },
+  {
+    "file": "raw/allcause_doy_ID_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27ID%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:41.324792+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 53741,
+    "sha256": "1005ed4b87a0b30ba1213a0b89ede92af142981574f5d6684d2fd0da5444e8b1"
+  },
+  {
+    "file": "raw/allcause_doy_ID_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27ID%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:42.119962+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 63126,
+    "sha256": "4c87bdf5bea5e5a38225c92f2453c92df16998f2d0c5c0704e8128820cf115c4"
+  },
+  {
+    "file": "raw/allcause_cause_IL.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27IL%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:43.883227+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 8705,
+    "sha256": "0ba16a5855a63f034cec4b4eb5d386b14b65c5ea6f2fd21b995735c0a3262d0e"
+  },
+  {
+    "file": "raw/allcause_doy_IL_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27IL%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:44.646180+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 21136,
+    "sha256": "e78a3e9945894222b7175d554d04f3e8e93522dc96fe943e89a07836c5d4c2d3"
+  },
+  {
+    "file": "raw/allcause_doy_IL_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27IL%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:45.443768+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 22847,
+    "sha256": "8de3f08f322e605aa96d46a5206d27f1cbce6dd8b2de9e949d4c70d9406ab377"
+  },
+  {
+    "file": "raw/allcause_cause_IN.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27IN%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:47.245132+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 8392,
+    "sha256": "c171dc141aaf3b4b46eaceeef54b7c5d8c90a0ef7cf8ed907dd2671a293e226c"
+  },
+  {
+    "file": "raw/allcause_doy_IN_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27IN%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:47.988042+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 6433,
+    "sha256": "f9d10e21570e96c351ec772a264fc287ce6574a5bcbed306420ace96c35972bd"
+  },
+  {
+    "file": "raw/allcause_doy_IN_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27IN%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:48.827266+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 82906,
+    "sha256": "9f42974b3619e008ab94d9f7451362a96f46ec215aa81f6b0afdf5dbc185f8e1"
+  },
+  {
+    "file": "raw/allcause_cause_IA.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27IA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:50.518930+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 8595,
+    "sha256": "b65e87da92bbd598eea2405bf213a0ae55ceca4eb99696697b1bcc1f830aa415"
+  },
+  {
+    "file": "raw/allcause_doy_IA_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27IA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:51.289942+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 29227,
+    "sha256": "0f7b4d51dba65e050a020f3f0acbfeec9c7716f186ca91ca8c58c82bf7f2ffa9"
+  },
+  {
+    "file": "raw/allcause_doy_IA_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27IA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:52.106126+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 44437,
+    "sha256": "180fe421e71b565530d4d74f9ca672e65af16399655f38d1c6a92c9574fb1aa1"
+  },
+  {
+    "file": "raw/allcause_cause_KS.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27KS%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:53.783470+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 9480,
+    "sha256": "8cf5e0cae86612c01e98f6536e0a9e0a785b00d2be062f362ab45b0825aa50c5"
+  },
+  {
+    "file": "raw/allcause_doy_KS_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27KS%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:54.632693+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 73229,
+    "sha256": "80ac3354710d4716ee84fce50f54f992e4341697f3a7f768d82bcf551e126d45"
+  },
+  {
+    "file": "raw/allcause_doy_KS_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27KS%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:55.566810+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 94353,
+    "sha256": "dab7105385a32e5cccb36a7cb219fe56fdb449d6ce1e6ede1f4229959b934290"
+  },
+  {
+    "file": "raw/allcause_cause_KY.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27KY%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:18:57.232443+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 9295,
+    "sha256": "5bac8bcfa763c5de14810aff696856223dc1b7b997c832d50a994a35ae5eeacc"
+  },
+  {
+    "file": "raw/allcause_doy_KY_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27KY%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:58.001071+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 36128,
+    "sha256": "76e8ae554425ce381dd7bcf2b56a9a356608b1abb87f17751c9f29b9212d9af9"
+  },
+  {
+    "file": "raw/allcause_doy_KY_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27KY%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:18:58.799135+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 41997,
+    "sha256": "3462a41ddde4c2526dc9067f65c534d1e8a17b2ad825beccff588dc8b78be3b1"
+  },
+  {
+    "file": "raw/allcause_cause_LA.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27LA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:00.666213+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 9430,
+    "sha256": "0ad2b805578e78c586ddb5e166abe58d56a764ef04979bb6c6e591704a173a8b"
+  },
+  {
+    "file": "raw/allcause_doy_LA_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27LA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:01.474311+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 58011,
+    "sha256": "d99937256a3ec86b18635e2e6aa1616b26504a467085c18477c390a05fa053b1"
+  },
+  {
+    "file": "raw/allcause_doy_LA_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27LA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:02.268696+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 60790,
+    "sha256": "926f46867c1cd1ec3f4faba3e67430b785e43e8cd86ef47dd6c3bfd405690d4e"
+  },
+  {
+    "file": "raw/allcause_cause_ME.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27ME%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:04.155041+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11192,
+    "sha256": "439797e5755a5824bb31ba948b5b2a947a832c0fe1f2e6db054d503da4a57cb5"
+  },
+  {
+    "file": "raw/allcause_doy_ME_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27ME%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:04.966665+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 46921,
+    "sha256": "72f2e86cd79b1c462d671cdd85527976a450d10c780d951f7cd55e7003946001"
+  },
+  {
+    "file": "raw/allcause_doy_ME_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27ME%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:05.838349+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 52395,
+    "sha256": "c51ad875a86b8d646050d05e357476716f69b14cba49771ed2249b4c7ce171b3"
+  },
+  {
+    "file": "raw/allcause_cause_MD.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MD%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:07.753687+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 9738,
+    "sha256": "ac625e54a7870507cb50b8b3b70f6ac4c9d8ffd7cc367c8118e80a37bfcfe663"
+  },
+  {
+    "file": "raw/allcause_doy_MD_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27MD%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:08.578635+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 21763,
+    "sha256": "9a387e8bd3726c9a94c7cd7397a8e87b9a64526ea118881b7bf1776ba84e5f61"
+  },
+  {
+    "file": "raw/allcause_doy_MD_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MD%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:09.425969+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 25699,
+    "sha256": "4a750ce06639aae353a04d10a3ec99a67699eafd7049b36fe14523111ac68f6c"
+  },
+  {
+    "file": "raw/allcause_cause_MA.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:11.284610+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10821,
+    "sha256": "8bdd5c7988eceb9a12a07870858c0d8a1cf3ebc051614ef2149ae5d636be74db"
+  },
+  {
+    "file": "raw/allcause_doy_MA_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27MA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:12.127806+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 61090,
+    "sha256": "eeeda5a45caa2553bfc1ae7486b421f7fd1a40e4bc9fe07f52e654e3d4f8ac83"
+  },
+  {
+    "file": "raw/allcause_doy_MA_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:12.923140+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 64566,
+    "sha256": "85f34b71bae68aef2fc104fbf5c9c479ddd0ee9e715fe44dcb46545dcf16506f"
+  },
+  {
+    "file": "raw/allcause_cause_MI.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MI%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:14.790812+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11097,
+    "sha256": "a4b551247a646e0c99ee327f789def8e9a7082ce539b6bd154815ebbd92c6870"
+  },
+  {
+    "file": "raw/allcause_doy_MI_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27MI%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:15.679008+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 55865,
+    "sha256": "e50163504e0c9b5f0e3bb69d46077e09ae2eae421e16e1afd816e735720c7a05"
+  },
+  {
+    "file": "raw/allcause_doy_MI_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MI%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:16.586977+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 91333,
+    "sha256": "325d5ddbc92ce174297e16830f0edd5a3a83987f332302d47978b7561df75f12"
+  },
+  {
+    "file": "raw/allcause_cause_MN.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MN%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:18.452649+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11110,
+    "sha256": "c422cc9ebd8b1251c926d896f1f732c65944b00935063edaf3dc363eec47055a"
+  },
+  {
+    "file": "raw/allcause_doy_MN_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27MN%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:19.328816+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 48945,
+    "sha256": "c061761bcd1ac97099698a49028cdd5671305b2c89401b245f4f73b05c90a750"
+  },
+  {
+    "file": "raw/allcause_doy_MN_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MN%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:20.184051+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 55217,
+    "sha256": "ec8b6632474ed8ae8f3effe51cb841e28f533746ad54740ae71378105ddddab7"
+  },
+  {
+    "file": "raw/allcause_cause_MS.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MS%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:22.113756+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 9892,
+    "sha256": "1e24863d3ff910e76dbb3e48f4d7f7f10c5988e2f04eb17978803405c1ca2a07"
+  },
+  {
+    "file": "raw/allcause_doy_MS_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27MS%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:23.029466+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 67851,
+    "sha256": "d9eeb62976e1e739c7d23114e74cabec984cf90d4ebf97e724200eee44067b78"
+  },
+  {
+    "file": "raw/allcause_doy_MS_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MS%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:23.897334+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 68669,
+    "sha256": "3c2a1213857da8c185aa18b8c7e14bfa4ae2b03faaf54dfc1b8849dde7f2e047"
+  },
+  {
+    "file": "raw/allcause_cause_MO.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MO%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:25.793453+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10142,
+    "sha256": "0e61a253aee3a38affd2da020c1604142670f3d7e91d40487d4da5f9c768d5b3"
+  },
+  {
+    "file": "raw/allcause_doy_MO_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27MO%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:26.637007+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 65754,
+    "sha256": "21c259a86b9cf85755b4779894ba45dbfe84f137c1982f09eda26130ba53e19f"
+  },
+  {
+    "file": "raw/allcause_doy_MO_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MO%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:27.545425+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 84460,
+    "sha256": "8af1f622537114a3c5936a3feefd00e37aeb78cc4b258d4688aaa5b118594855"
+  },
+  {
+    "file": "raw/allcause_cause_MT.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:29.688290+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11788,
+    "sha256": "8dcbbcfe9c1a22f74c04eb9e12c207faafc1f777b203b12d21b413c30b62028e"
+  },
+  {
+    "file": "raw/allcause_doy_MT_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27MT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:30.555067+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 79118,
+    "sha256": "7777284603ff81c05220b65081e1717850b4046c952aacbde69a341d7fa4dd30"
+  },
+  {
+    "file": "raw/allcause_doy_MT_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27MT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:31.559495+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 87035,
+    "sha256": "cfa2fe6e446249e84517b9884cb23ef3b6f4f1f7e1842965d2df604229f3090c"
+  },
+  {
+    "file": "raw/allcause_cause_NE.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NE%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:33.472676+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 9554,
+    "sha256": "deb7a8c17b2661d90445e094424dbae52fd63d478b6b79a43c89c99666986db0"
+  },
+  {
+    "file": "raw/allcause_doy_NE_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27NE%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:34.306353+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 67805,
+    "sha256": "74e47a52c7601b501d926f146a5d3116a28965544d4f94efd7fea00dc51850f4"
+  },
+  {
+    "file": "raw/allcause_doy_NE_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NE%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:35.182328+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 72732,
+    "sha256": "94042c32db1bb75bd85e3335f1448511db45f5a2d37a72110a21ee8688400114"
+  },
+  {
+    "file": "raw/allcause_cause_NV.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NV%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:37.111770+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11004,
+    "sha256": "f6d3fc2cf41f94ab88e35d554c7cc04c445000b1447e7aa9fde2b8527bf93dd3"
+  },
+  {
+    "file": "raw/allcause_doy_NV_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27NV%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:37.940084+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 52869,
+    "sha256": "f4dc01ce2c226a10ea2e844cf1308fb3f596ff24d4253a1f23809b6bf11ac0d4"
+  },
+  {
+    "file": "raw/allcause_doy_NV_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NV%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:38.762182+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 55293,
+    "sha256": "a2095e4a5ce4877ef22d7f42ef542643ee1b03b07013b400d0910438a56de2e9"
+  },
+  {
+    "file": "raw/allcause_cause_NH.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NH%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:40.715244+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 8976,
+    "sha256": "ca98ecebbb27d5bf645677a762b93906aea4f3cfc10ef324330617be754063ce"
+  },
+  {
+    "file": "raw/allcause_doy_NH_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27NH%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:41.522301+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 19921,
+    "sha256": "5a5e34ddc4856dd1060b6873193c80e788d39149f6870917097f7ef4d1729c6b"
+  },
+  {
+    "file": "raw/allcause_doy_NH_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NH%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:42.351033+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 19305,
+    "sha256": "1be47266093ce949803c1da4e583cd7caf93b06c7181cdb27be1a3716883f867"
+  },
+  {
+    "file": "raw/allcause_cause_NJ.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NJ%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:44.226780+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10143,
+    "sha256": "71985ee012dbcf81904379040e8c866f2f711b63771dd4cbf3bdaef0313bbcff"
+  },
+  {
+    "file": "raw/allcause_doy_NJ_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27NJ%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:45.071303+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 60767,
+    "sha256": "eb4ee39e97bcb3542a0aa9d787a9accff26851b05cb0f4a320ee3c0d068dd12c"
+  },
+  {
+    "file": "raw/allcause_doy_NJ_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NJ%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:45.922087+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 73614,
+    "sha256": "e5c2007180ccec3f44f9feba86697af286b3b78b133ed3c37184bcf088a03029"
+  },
+  {
+    "file": "raw/allcause_cause_NM.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NM%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:48.016110+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11386,
+    "sha256": "9504fda49e1ef2d45a503e39f74761226964519b6ccce4df20d0d18704b5d3b6"
+  },
+  {
+    "file": "raw/allcause_doy_NM_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27NM%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:48.959835+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 77270,
+    "sha256": "b189254cb0a70c0b0dbc6ac409ccdc379da123de3d99fa8295158fb1c06bd48a"
+  },
+  {
+    "file": "raw/allcause_doy_NM_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NM%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:49.840083+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 80503,
+    "sha256": "588c94872b46fd3c7773915dd4e2eec6792e344a59649d14725546d379a302ea"
+  },
+  {
+    "file": "raw/allcause_cause_NY.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NY%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:51.888493+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10660,
+    "sha256": "2075a1d300398aa948f1eab083d232bdf4f74bd5d05bedd5d7181803b9f56f09"
+  },
+  {
+    "file": "raw/allcause_doy_NY_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27NY%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:52.776001+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 100208,
+    "sha256": "381c039eb1a67f1bfac1db89be82e3cc4f8a0ffea82f41d22cca6362c17e496c"
+  },
+  {
+    "file": "raw/allcause_doy_NY_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NY%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:53.693276+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 81275,
+    "sha256": "1c3351a448af2f33ef92deb94c0da60a312f817bbd2d6b5008965d5af9e0077f"
+  },
+  {
+    "file": "raw/allcause_cause_NC.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NC%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:55.749375+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10864,
+    "sha256": "861631d20c5f45c3775d2953288c26e8d9af04cc04492e4aec9e7df0c3edcf20"
+  },
+  {
+    "file": "raw/allcause_doy_NC_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27NC%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:56.645387+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 88956,
+    "sha256": "4b4cc4bae0c960fb003eee235b6a280d395f641784f03f6a9ac4b68222c391a9"
+  },
+  {
+    "file": "raw/allcause_doy_NC_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27NC%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:19:57.507840+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 99117,
+    "sha256": "405c7c7cc9ba674eac14e877c9d69f5fc2fdef2fc5923b674e63f2768a431385"
+  },
+  {
+    "file": "raw/allcause_cause_ND.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27ND%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:19:59.446444+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11378,
+    "sha256": "f6d66701800652cb1a9d9796b2734dc54e0ae9084bc2c62df40211b07139b5a2"
+  },
+  {
+    "file": "raw/allcause_doy_ND_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27ND%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:00.298808+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 66441,
+    "sha256": "87568d75dfbdd6e2311b30464c12fc13ba4153f4f97c7b490c4a58b204d9d7e9"
+  },
+  {
+    "file": "raw/allcause_doy_ND_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27ND%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:01.130121+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 64491,
+    "sha256": "3743e1a7c3d88706f707c2c6e8c26143ba4c3ab4bf6e7f9738ee054986187112"
+  },
+  {
+    "file": "raw/allcause_cause_OH.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27OH%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:02.992501+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10284,
+    "sha256": "696a00ebbe8de2a24c299536bc5cc6e20cea2ce2601451ab2374bea884cfeda8"
+  },
+  {
+    "file": "raw/allcause_doy_OH_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27OH%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:03.805473+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 40373,
+    "sha256": "769a18a559da035f296f7f3bf2102403f582e50cdbb79247c7d7ddd57de9618a"
+  },
+  {
+    "file": "raw/allcause_doy_OH_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27OH%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:04.641856+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 54124,
+    "sha256": "828c003c8019fedc4c179994c03f53073483011d6316bff39e3ae9355632bb78"
+  },
+  {
+    "file": "raw/allcause_cause_OK.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27OK%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:06.478199+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10807,
+    "sha256": "5efebb4a028703f94eb497d0cbf44e0007e03446ab0675787deb10d1fde334ce"
+  },
+  {
+    "file": "raw/allcause_doy_OK_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27OK%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:07.296908+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 66192,
+    "sha256": "ff6df68975e01a12d425ea12946892c0e25573f13435cdbd1fb63f84cbf55d27"
+  },
+  {
+    "file": "raw/allcause_doy_OK_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27OK%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:08.157662+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 78639,
+    "sha256": "edda0baafd2ab34c2c148863ab8794308ae7bfa0e85636c4c2301ef9c8ff361e"
+  },
+  {
+    "file": "raw/allcause_cause_OR.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27OR%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:10.009164+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11672,
+    "sha256": "9f3fa53b489a36757395dccf80c07ec32b9d4f30102fc628f310deb9ef4bce95"
+  },
+  {
+    "file": "raw/allcause_doy_OR_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27OR%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:10.818577+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 70342,
+    "sha256": "07ed74b11c3184b189db0d75303edb0a627ae5131a001e362ead6fa1eb936956"
+  },
+  {
+    "file": "raw/allcause_doy_OR_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27OR%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:11.643948+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 71276,
+    "sha256": "4af6c9d19d52fcbd708951ee3a7ed57d513314d3014dfb690e669ad1de6f7ed9"
+  },
+  {
+    "file": "raw/allcause_cause_PA.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27PA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:13.566982+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10998,
+    "sha256": "6492a4863ee7f4d5475d67c063b0fca80dd2033aae889783272d8f49bb330e7b"
+  },
+  {
+    "file": "raw/allcause_doy_PA_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27PA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:14.404760+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 38150,
+    "sha256": "2b249033a321a13a42e1cc26b5fc98ed83d1872aeff5305b6188951bb7964e97"
+  },
+  {
+    "file": "raw/allcause_doy_PA_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27PA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:15.307453+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 57044,
+    "sha256": "ac23674c610f79a34994ff62ff82992a569785cce65a0a5f49fd6b4b4fbf1c1f"
+  },
+  {
+    "file": "raw/allcause_cause_RI.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27RI%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:17.282413+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 6723,
+    "sha256": "147f827ede52c8f20ff6f62ee32ea511cd4718643e49a9fe4310fc1d6810410c"
+  },
+  {
+    "file": "raw/allcause_doy_RI_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27RI%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:18.121805+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11459,
+    "sha256": "182d80253384e0f21e7d54c4760dc1d1351659877c6027cb982ea6f8315515f7"
+  },
+  {
+    "file": "raw/allcause_doy_RI_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27RI%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:18.928296+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 12807,
+    "sha256": "83c99b13b747ae6a61dba09fb3433beb8e131bcbf7294cdffef44ddb4fbc6952"
+  },
+  {
+    "file": "raw/allcause_cause_SC.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27SC%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:20.871400+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11394,
+    "sha256": "141c7b7164b7aa6c53cf62495cbff37bb19eca19fc7094ace115e575ed0d60bc"
+  },
+  {
+    "file": "raw/allcause_doy_SC_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27SC%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:21.686994+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 76199,
+    "sha256": "61987f14e02823519592d23580e2e5b40928ca5b19ec604fdc208eeb799d0a57"
+  },
+  {
+    "file": "raw/allcause_doy_SC_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27SC%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:22.821368+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 73765,
+    "sha256": "8aab0605e6f48341f1a932a03fd63c400e85b330051dd356b465c220c54737c0"
+  },
+  {
+    "file": "raw/allcause_cause_SD.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27SD%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:24.788041+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11086,
+    "sha256": "0eb76e8703acffbe2f89017ad36d06527749285ecc518f96c68e4864d0d496c8"
+  },
+  {
+    "file": "raw/allcause_doy_SD_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27SD%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:25.614318+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 69862,
+    "sha256": "a0a556797fdae36fb9a479b0e5c35b2af2f44cb70e253473664d358ab8f8f605"
+  },
+  {
+    "file": "raw/allcause_doy_SD_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27SD%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:26.504859+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 76667,
+    "sha256": "05cd1f80a509d3edd5bb9ff8f0c5fe4a7e28b389d0a5271224dffbdd1107b29c"
+  },
+  {
+    "file": "raw/allcause_cause_TN.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27TN%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:28.389658+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10462,
+    "sha256": "c46bfb8223d157dc8ec8024fda6c6818fcc6741c778ea3bbb34b1654953447dc"
+  },
+  {
+    "file": "raw/allcause_doy_TN_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27TN%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:29.212443+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 51521,
+    "sha256": "0648fbcf8c0d09e5726c7551386d27f538ee84945d05f0c21bbca76521a47b71"
+  },
+  {
+    "file": "raw/allcause_doy_TN_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27TN%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:30.036376+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 56799,
+    "sha256": "a1dd6722aab0de6f771aff097335ee292a391df3c3332b7889e4cbcadf9ffdcc"
+  },
+  {
+    "file": "raw/allcause_cause_TX.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27TX%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:31.976342+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11352,
+    "sha256": "9f64b7b2d1bbce17c0bc25abb9612dcaa8caa1bb8ca175e29568d45d3cbdbd17"
+  },
+  {
+    "file": "raw/allcause_doy_TX_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27TX%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:32.846007+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 109352,
+    "sha256": "bb4187acae7bba4fdc30b4511d76f2da040a845231a01a0ed6d18795bc6e214b"
+  },
+  {
+    "file": "raw/allcause_doy_TX_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27TX%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:33.705294+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 93872,
+    "sha256": "d672f328a4f8f4709144849677b662c78c4c238c2c3c92efa65f5df74e112a11"
+  },
+  {
+    "file": "raw/allcause_cause_UT.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27UT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:35.504167+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11404,
+    "sha256": "aba101b5f41cad87fdf868fb1bf0a2269f84be473cb752806201be6a4a5cfbf7"
+  },
+  {
+    "file": "raw/allcause_doy_UT_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27UT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:36.312964+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 64203,
+    "sha256": "ba6a3df7ceef07f6e9ca8452598a8a726878bd7d46af61bd2a45dd34a51f9d8f"
+  },
+  {
+    "file": "raw/allcause_doy_UT_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27UT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:37.129671+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 69105,
+    "sha256": "86660ccaf53a6e9102fad189c350886a510de169bd4bc83f4b71126dc01ccd1d"
+  },
+  {
+    "file": "raw/allcause_cause_VT.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27VT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:39.119515+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 7378,
+    "sha256": "190ae6edff2ef07737a86f7288b3b9485fefff9e1f520db7005a5ccfc1f24959"
+  },
+  {
+    "file": "raw/allcause_doy_VT_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27VT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:39.921006+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11240,
+    "sha256": "58297681ed26c3c9f1d152907b912d9f2c86db8fed61ea9ff6cc42547e4b82ac"
+  },
+  {
+    "file": "raw/allcause_doy_VT_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27VT%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:40.716423+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 15475,
+    "sha256": "e85249f59d6e11d65d88906c7ac14a3508e6263bc64ba61cccbac5238377876a"
+  },
+  {
+    "file": "raw/allcause_cause_VA.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27VA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:42.650604+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11148,
+    "sha256": "8e5e1a8f5cd7b87d1eb83df0becdbbf0648d8c2affca741b965d7129fa731e22"
+  },
+  {
+    "file": "raw/allcause_doy_VA_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27VA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:43.475086+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 44698,
+    "sha256": "2ef68036c1a8cb13e9cda1e971da5d156bb664a95e24a7f4b6a4c1d0ef689735"
+  },
+  {
+    "file": "raw/allcause_doy_VA_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27VA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:44.378816+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 73350,
+    "sha256": "cae6a1882fc3cc5ddae9518fb983df5074d4f8c2b0e6d9c1a062002ae8dd969f"
+  },
+  {
+    "file": "raw/allcause_cause_WA.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27WA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:46.344863+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11768,
+    "sha256": "a9c2254ee5e926aef2141074d3d7ddfc42e8d1dcf6345a6c119a917ad3ba83d0"
+  },
+  {
+    "file": "raw/allcause_doy_WA_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27WA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:47.193133+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 65102,
+    "sha256": "2e6c2c169309a81b03922510ce18e9ba5d2f745a4cb8f54c93b6b67bfd078031"
+  },
+  {
+    "file": "raw/allcause_doy_WA_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27WA%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:48.053231+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 69914,
+    "sha256": "739fed6689d3fcdf41b6eec957e24cd5f96b85e1e2aa2a64391575086f01c3b8"
+  },
+  {
+    "file": "raw/allcause_cause_WV.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27WV%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:50.073633+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 10810,
+    "sha256": "4ed708103513bed1350642c92a58fe6e618945e3508bca43dfab1d39c858b4be"
+  },
+  {
+    "file": "raw/allcause_doy_WV_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27WV%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:50.902634+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 38907,
+    "sha256": "dd6287f2176bf5ce0e1f702bca9daa1b8ae460b55ff1018a660df4a6bb9d69ce"
+  },
+  {
+    "file": "raw/allcause_doy_WV_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27WV%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:51.731802+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 48337,
+    "sha256": "c396fc0ad0716c7fd8ca3c50cbfbff5c0af98f9508c54747812b8d9aea266d82"
+  },
+  {
+    "file": "raw/allcause_cause_WI.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27WI%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:53.696845+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11107,
+    "sha256": "9e3cbf144209e65c8755c6754321febcd03aeeb51143bd118478af65007fd066"
+  },
+  {
+    "file": "raw/allcause_doy_WI_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27WI%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:54.521991+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 54866,
+    "sha256": "1fba90f7666e8136178226c41d7b881245034620f2b9559b92e992e413a3bf97"
+  },
+  {
+    "file": "raw/allcause_doy_WI_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27WI%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:55.406790+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 76396,
+    "sha256": "37463f3b7c4c1174b7cd134a6c02c8ad114a8e4d59957b9d8a8d0d98c329c9fa"
+  },
+  {
+    "file": "raw/allcause_cause_WY.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27WY%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cnwcg_general_cause",
+    "retrieved_utc": "2026-11-11T00:20:57.434281+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 11222,
+    "sha256": "3f698c1c3f81461366a1ebe4ff4587fb8e574cf2ad6fdb98d212945285410fef"
+  },
+  {
+    "file": "raw/allcause_doy_WY_2015.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2019+AND+state+%3D+%27WY%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:58.268634+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 63376,
+    "sha256": "013727eeb112251be820cdb5958167928116ea033d468f119c03cdd80ecaae95"
+  },
+  {
+    "file": "raw/allcause_doy_WY_2020.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2020+AND+fire_year+%3C%3D+2024+AND+state+%3D+%27WY%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22objectid%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=fire_year%2Cdiscovery_doy",
+    "retrieved_utc": "2026-11-11T00:20:59.155366+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 66701,
+    "sha256": "67d0f4963b2ea9b3d1aba7f12d20c79a6eff1041b4d94398a4aefb83c700ffbd"
+  },
+  {
+    "file": "raw/count_study.json",
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_FireOccurrenceCurrentEdition_01/MapServer/0/query?f=json&where=fire_year+%3E%3D+2015+AND+fire_year+%3C%3D+2024+AND+state+IN+%28%27AL%27%2C%27AZ%27%2C%27AR%27%2C%27CA%27%2C%27CO%27%2C%27CT%27%2C%27DE%27%2C%27DC%27%2C%27FL%27%2C%27GA%27%2C%27ID%27%2C%27IL%27%2C%27IN%27%2C%27IA%27%2C%27KS%27%2C%27KY%27%2C%27LA%27%2C%27ME%27%2C%27MD%27%2C%27MA%27%2C%27MI%27%2C%27MN%27%2C%27MS%27%2C%27MO%27%2C%27MT%27%2C%27NE%27%2C%27NV%27%2C%27NH%27%2C%27NJ%27%2C%27NM%27%2C%27NY%27%2C%27NC%27%2C%27ND%27%2C%27OH%27%2C%27OK%27%2C%27OR%27%2C%27PA%27%2C%27RI%27%2C%27SC%27%2C%27SD%27%2C%27TN%27%2C%27TX%27%2C%27UT%27%2C%27VT%27%2C%27VA%27%2C%27WA%27%2C%27WV%27%2C%27WI%27%2C%27WY%27%29&returnCountOnly=true",
+    "retrieved_utc": "2026-11-11T00:21:01.174826+00:00",
+    "http_status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes": 16,
+    "sha256": "a317340ecfc09a493371a3dec65a826fc34ad004f7625a8b521d057d9398cd8b"
+  },
+  {
+    "file": "raw/usdm_SD_2015.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2015&enddate=12%2F31%2F2015&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:02.185574+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 313944,
+    "sha256": "2f1b8719d5c5d292ce29e8bcb796969cf7b38f93381b9c0966eb5342218b2036"
+  },
+  {
+    "file": "raw/usdm_SD_2016.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2016&enddate=12%2F31%2F2016&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:03.133303+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 313922,
+    "sha256": "2db33c1c859ec9dc4d84326dfd38df10c92426a6be0cea46ebf930c7cc45a228"
+  },
+  {
+    "file": "raw/usdm_SD_2017.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2017&enddate=12%2F31%2F2017&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:03.889760+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 316195,
+    "sha256": "a5df4a03c6d68a5a8082c1d2f6fcd8273bd1360c01a84c397ff8790c2cf33110"
+  },
+  {
+    "file": "raw/usdm_SD_2018.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2018&enddate=12%2F31%2F2018&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:04.730042+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 314228,
+    "sha256": "f1b0d600768ff7af1ce749212ead4e74ebd43e3ea82ad743966452a64cb7f598"
+  },
+  {
+    "file": "raw/usdm_SD_2019.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2019&enddate=12%2F31%2F2019&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:05.667519+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 313397,
+    "sha256": "3642565057aae5f9ab2aae525c8f6762e371346e131accd73028bfebcddc9ef0"
+  },
+  {
+    "file": "raw/usdm_SD_2020.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2020&enddate=12%2F31%2F2020&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:06.610093+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 314759,
+    "sha256": "33be173a8bf69ffb358b455d7c5caf073375bbd1aaa7f8787290a4bb17ecd3e8"
+  },
+  {
+    "file": "raw/usdm_SD_2021.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2021&enddate=12%2F31%2F2021&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:07.506816+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 321052,
+    "sha256": "56d7cfc212c80ea6499e4dcf0c76ef1ba6a5e9626ba02e6b5620ad4d6437b24c"
+  },
+  {
+    "file": "raw/usdm_SD_2022.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2022&enddate=12%2F31%2F2022&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:08.511032+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 318186,
+    "sha256": "70eb2e027b44ccbf4b9d4ec75a29b3a755c82ee4acb09f332298c36ebb07d87c"
+  },
+  {
+    "file": "raw/usdm_SD_2023.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2023&enddate=12%2F31%2F2023&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:09.464659+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 316076,
+    "sha256": "baa73c507e2015176ffc962515f0d61a6127457252c63828dc8df70892804a87"
+  },
+  {
+    "file": "raw/usdm_SD_2024.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1%2F1%2F2024&enddate=12%2F31%2F2024&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:10.270689+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 322046,
+    "sha256": "ee5bc52b99fa17e2177aa53467b0615eca3889fe00200b473f008cd0022ac95b"
+  },
+  {
+    "file": "raw/usdm_MT_2015.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2015&enddate=12%2F31%2F2015&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:11.213626+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 271416,
+    "sha256": "1e4963427cb89870366c0a96e60e570ad42951bafb86cdc71a4c45f181ecb0e4"
+  },
+  {
+    "file": "raw/usdm_MT_2016.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2016&enddate=12%2F31%2F2016&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:12.053473+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 270442,
+    "sha256": "25b5ab1c8141d3987cd9601c200b05b7f25af045979fa90af49ab592c8840b5f"
+  },
+  {
+    "file": "raw/usdm_MT_2017.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2017&enddate=12%2F31%2F2017&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:12.929099+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 273103,
+    "sha256": "f60f7f09a6a9b506f8b10a24964fbc01dd6caf7f759a0dafbb5ac762bd7b51a2"
+  },
+  {
+    "file": "raw/usdm_MT_2018.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2018&enddate=12%2F31%2F2018&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:13.894550+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 270068,
+    "sha256": "e5ed23f1723913dea7e8847d710625a0c2764bb30b58a871e46234c99f6ff0f6"
+  },
+  {
+    "file": "raw/usdm_MT_2019.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2019&enddate=12%2F31%2F2019&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:14.766347+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 269461,
+    "sha256": "1bc13fa835a842dbaf03ae73c7ef8287fd9e8a6b2f362371f25c536284b23ea1"
+  },
+  {
+    "file": "raw/usdm_MT_2020.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2020&enddate=12%2F31%2F2020&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:15.597844+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 270190,
+    "sha256": "20d4b91992bd2cab317d591608f70d75017b4a27b95a59ca653c50f896a7ad1e"
+  },
+  {
+    "file": "raw/usdm_MT_2021.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2021&enddate=12%2F31%2F2021&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:16.383776+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 279366,
+    "sha256": "5b66cde007385f80a65d519e2f50ff68b2ccbd1e33e92c78e6dbc200a31e4ead"
+  },
+  {
+    "file": "raw/usdm_MT_2022.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2022&enddate=12%2F31%2F2022&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:17.186749+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 277426,
+    "sha256": "f34cfd31969a15ab477ac28a8d1ee8bea8a26f67cac20894083fd906f0fa6158"
+  },
+  {
+    "file": "raw/usdm_MT_2023.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2023&enddate=12%2F31%2F2023&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:18.110498+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 272175,
+    "sha256": "89efc2b61e8c5d3559ca4140c12b1d8a159a2d585831b7864bb9f223af445291"
+  },
+  {
+    "file": "raw/usdm_MT_2024.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MT&startdate=1%2F1%2F2024&enddate=12%2F31%2F2024&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:19.088544+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 278886,
+    "sha256": "1b62eb929e29d494f4f3b66d3dd4c22fa156a60692b76639a2e5416a486ee9ab"
+  },
+  {
+    "file": "raw/usdm_ND_2015.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2015&enddate=12%2F31%2F2015&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:19.891930+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 251744,
+    "sha256": "a7d01cb3c3419d37ef0530e0b87636f6dd579773cdfae5bc8ec00022abd1c338"
+  },
+  {
+    "file": "raw/usdm_ND_2016.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2016&enddate=12%2F31%2F2016&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:20.767355+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 251527,
+    "sha256": "6832c1e058db1eefbdacfce5830f8223177675859f4708c7e73d0e01bfd2b909"
+  },
+  {
+    "file": "raw/usdm_ND_2017.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2017&enddate=12%2F31%2F2017&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:21.825956+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 254538,
+    "sha256": "991d798a7a2e1ad17603346bfdfeba191a46412a85a74c04811618bb18ce492e"
+  },
+  {
+    "file": "raw/usdm_ND_2018.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2018&enddate=12%2F31%2F2018&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:22.707999+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 253366,
+    "sha256": "8fc2854efdaa09294029bd8677ef0bf607e6c0eaa07893c3c8d635253233bb1f"
+  },
+  {
+    "file": "raw/usdm_ND_2019.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2019&enddate=12%2F31%2F2019&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:23.547377+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 251616,
+    "sha256": "b195221c83291833c89b95a55feeaa58572d2dac62f0d241990df16f534c07a9"
+  },
+  {
+    "file": "raw/usdm_ND_2020.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2020&enddate=12%2F31%2F2020&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:24.315034+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 253248,
+    "sha256": "018e744ae5262114e1e5f2e9522bc967e8b1ccfeb4ae27213d8dc448d2d29e19"
+  },
+  {
+    "file": "raw/usdm_ND_2021.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2021&enddate=12%2F31%2F2021&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:25.088675+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 262657,
+    "sha256": "11cada79c59e450ae8b9bbd2291f2d4786fa4d07e3ddd651eda3d0ab6dac5062"
+  },
+  {
+    "file": "raw/usdm_ND_2022.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2022&enddate=12%2F31%2F2022&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:25.960295+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 254257,
+    "sha256": "d25e2858adf51f206616ee353d1a2354e27e14c5619df3129a11aaeebf6845db"
+  },
+  {
+    "file": "raw/usdm_ND_2023.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2023&enddate=12%2F31%2F2023&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:26.851763+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 253513,
+    "sha256": "0c21b545d1239c7ebc5cfd726e03f0d2524c39297c41cd892e240a0612124e8a"
+  },
+  {
+    "file": "raw/usdm_ND_2024.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1%2F1%2F2024&enddate=12%2F31%2F2024&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:27.656291+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 257921,
+    "sha256": "681add0f758297424131f40e503574031a125c06141aa9e6c0b5c4e8356a8450"
+  },
+  {
+    "file": "raw/usdm_WY_2015.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2015&enddate=12%2F31%2F2015&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:28.328962+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 109752,
+    "sha256": "259b8322847afe489c9007fd64026f08a212c17a37d5fe682843627de21d54d8"
+  },
+  {
+    "file": "raw/usdm_WY_2016.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2016&enddate=12%2F31%2F2016&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:29.129604+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 110116,
+    "sha256": "198772db638617fc96b15230bc4f1dedb77f47bdf9c34d20b7cbe6685912b18c"
+  },
+  {
+    "file": "raw/usdm_WY_2017.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2017&enddate=12%2F31%2F2017&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:30.045662+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 109799,
+    "sha256": "2d501455a8daf132fcf57e8654d138e3ac387e043172f09faa8efcb4ea804c81"
+  },
+  {
+    "file": "raw/usdm_WY_2018.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2018&enddate=12%2F31%2F2018&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:30.731282+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 109857,
+    "sha256": "d6ec84ccae0ff08d25fc2bb550f2d7dc9d8446e21f168a0a15db7da2e03a0680"
+  },
+  {
+    "file": "raw/usdm_WY_2019.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2019&enddate=12%2F31%2F2019&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:31.568394+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 109737,
+    "sha256": "2996e025f7cd69b1312f0715ad9fb344738566e4d65e6f69c8aaaedcd187df71"
+  },
+  {
+    "file": "raw/usdm_WY_2020.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2020&enddate=12%2F31%2F2020&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:32.313459+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 111299,
+    "sha256": "aed1da7050048c843746034138525effea303aa3955b8fb3524314efeb2ffcb0"
+  },
+  {
+    "file": "raw/usdm_WY_2021.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2021&enddate=12%2F31%2F2021&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:33.433710+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 113310,
+    "sha256": "79c9c0c1299b8aa5f5a8cd7def6654d26d40bd5e0c5efd83d0490679a3841886"
+  },
+  {
+    "file": "raw/usdm_WY_2022.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2022&enddate=12%2F31%2F2022&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:34.418842+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 112592,
+    "sha256": "d8685245dc5a165b61c96823a66358180405a13a8d2de6725bc996df11842ce8"
+  },
+  {
+    "file": "raw/usdm_WY_2023.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2023&enddate=12%2F31%2F2023&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:35.320671+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 110319,
+    "sha256": "a4733bf08101c923206340865afd12e5c5b57662c47a2ee006846cc735066790"
+  },
+  {
+    "file": "raw/usdm_WY_2024.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1%2F1%2F2024&enddate=12%2F31%2F2024&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:36.157043+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 113660,
+    "sha256": "38329e0497deb7ad66f1ac15a0a2f5f9de50e6e399fd836ed99ebff8e2085cac"
+  },
+  {
+    "file": "raw/usdm_CO_2015.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2015&enddate=12%2F31%2F2015&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:36.908032+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 306184,
+    "sha256": "ef2b2687b85ac79eb52cd302635599c872ebbfe9371a9d55e16ff73504b351bc"
+  },
+  {
+    "file": "raw/usdm_CO_2016.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2016&enddate=12%2F31%2F2016&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:37.807503+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 305270,
+    "sha256": "70a0bce8860111132b19d14e250ddb06b1533096acfa6150197f8b3e02638589"
+  },
+  {
+    "file": "raw/usdm_CO_2017.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2017&enddate=12%2F31%2F2017&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:38.603622+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 305608,
+    "sha256": "cad737f52ca687cb112fcb79b97bd71982e60c8dd1edcd6925d2001dab5ba5c6"
+  },
+  {
+    "file": "raw/usdm_CO_2018.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2018&enddate=12%2F31%2F2018&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:39.333068+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 314703,
+    "sha256": "61ab8ccb6bf1f3061decda1334c44798b6c5506022fefc1a3d24e2f07356d3be"
+  },
+  {
+    "file": "raw/usdm_CO_2019.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2019&enddate=12%2F31%2F2019&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:40.078813+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 307792,
+    "sha256": "c5d8807901b51b391adb7a7b956003beafaeedd8e34f88c36762cb6ded689532"
+  },
+  {
+    "file": "raw/usdm_CO_2020.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2020&enddate=12%2F31%2F2020&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:40.910346+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 315348,
+    "sha256": "327fe4e4ffbbfe0b6dca65b0ecb8d8e5372b425f67015fb1912b117dbb9daf31"
+  },
+  {
+    "file": "raw/usdm_CO_2021.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2021&enddate=12%2F31%2F2021&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:41.670568+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 314527,
+    "sha256": "36de0dc990648d7a93e548fd113a02d696a9c9019d57237061747463da83499d"
+  },
+  {
+    "file": "raw/usdm_CO_2022.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2022&enddate=12%2F31%2F2022&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:42.575837+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 312123,
+    "sha256": "bb2085139437e39a21fab315b61cc0ab1c064a57d2022a06983a6c8406516d0b"
+  },
+  {
+    "file": "raw/usdm_CO_2023.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2023&enddate=12%2F31%2F2023&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:43.391986+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 306642,
+    "sha256": "4b47a10e9c40895934661d19556d403c7954248176240489ea5442ed17d800a8"
+  },
+  {
+    "file": "raw/usdm_CO_2024.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1%2F1%2F2024&enddate=12%2F31%2F2024&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:44.297162+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 311924,
+    "sha256": "eaae9ac46b98d94e455d8d03fc109a6803f5670647f3a38f49378e28658e1a2e"
+  },
+  {
+    "file": "raw/usdm_CA_2015.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2015&enddate=12%2F31%2F2015&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:45.180031+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 297710,
+    "sha256": "724f20e81f50bfa3200a10cfbe24d1cfbc9452c7fcd222903888aa72c1e7d72c"
+  },
+  {
+    "file": "raw/usdm_CA_2016.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2016&enddate=12%2F31%2F2016&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:46.086128+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 290950,
+    "sha256": "ba3738f45c9ed73bf4bca953976c42fa2fa1e131e33026d15edd41fd9c91c794"
+  },
+  {
+    "file": "raw/usdm_CA_2017.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2017&enddate=12%2F31%2F2017&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:47.049139+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 279071,
+    "sha256": "f5aa0cabeef404f85a0394d2824fe3c39becd4fdb33d494d124523650a3ba9d4"
+  },
+  {
+    "file": "raw/usdm_CA_2018.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2018&enddate=12%2F31%2F2018&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:47.794430+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 280152,
+    "sha256": "e02818380df0ee6e59bc5db745996e00e5c1d552f91b94b612f7718c961ce223"
+  },
+  {
+    "file": "raw/usdm_CA_2019.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2019&enddate=12%2F31%2F2019&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:48.646681+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 278392,
+    "sha256": "0f8aad6f6d90fe4297f217a4d922f839188436c883f75430f303b2096afb5309"
+  },
+  {
+    "file": "raw/usdm_CA_2020.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2020&enddate=12%2F31%2F2020&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:49.451559+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 283753,
+    "sha256": "236542a6a1ee582b15fdb9a39070f5dd8f604c8a0a22d6770d45f8c7097e49d6"
+  },
+  {
+    "file": "raw/usdm_CA_2021.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2021&enddate=12%2F31%2F2021&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:50.222720+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 294160,
+    "sha256": "da0e9a6b1816cc6c8622db5c88a9292e94bf796686f1c370cddc2af7a503ed1c"
+  },
+  {
+    "file": "raw/usdm_CA_2022.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2022&enddate=12%2F31%2F2022&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:51.039554+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 291698,
+    "sha256": "5dc4a4e41e6ca88ecc90f5371621510b481abb129fc6d0ffab61248215369ca1"
+  },
+  {
+    "file": "raw/usdm_CA_2023.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2023&enddate=12%2F31%2F2023&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:51.909596+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 279546,
+    "sha256": "9f2acd421d15cca519940666e27a642d40f88105fe483542be83144137b482fe"
+  },
+  {
+    "file": "raw/usdm_CA_2024.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1%2F1%2F2024&enddate=12%2F31%2F2024&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:52.983104+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 283335,
+    "sha256": "1a7754acd37475449a98600fe581e4e5e8046d3c07724ca9fab71e1564682042"
+  },
+  {
+    "file": "raw/usdm_TX_2015.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2015&enddate=12%2F31%2F2015&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:54.090545+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1218151,
+    "sha256": "40205292858ba8b9c2b82aa7da8b1bc14b692435415ea2d80dddf88dfbc82334"
+  },
+  {
+    "file": "raw/usdm_TX_2016.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2016&enddate=12%2F31%2F2016&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:55.103374+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1207552,
+    "sha256": "f5a60c226f13e94f5c3bbe91589df447731cfea0b5df287727e1a4291b51971f"
+  },
+  {
+    "file": "raw/usdm_TX_2017.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2017&enddate=12%2F31%2F2017&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:56.331287+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1208465,
+    "sha256": "5674785b71ecfc5fc26821c7be1ae02ff1e3441b3ac8b88335c97068b8cf802f"
+  },
+  {
+    "file": "raw/usdm_TX_2018.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2018&enddate=12%2F31%2F2018&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:57.411035+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1222988,
+    "sha256": "20818a1270d9e314516760ddf1b9be6febeba40f398fa38f3ad10a4a30c77576"
+  },
+  {
+    "file": "raw/usdm_TX_2019.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2019&enddate=12%2F31%2F2019&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:58.430220+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1212533,
+    "sha256": "83675a28129380e8a12aa6b979e0622f5414981730f15613a11b5dbbf018be48"
+  },
+  {
+    "file": "raw/usdm_TX_2020.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2020&enddate=12%2F31%2F2020&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:21:59.638718+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1220291,
+    "sha256": "2ebf49bf9646540c9d18d558b7ba850754e98e76c01dc8c72260bcbe3783eeff"
+  },
+  {
+    "file": "raw/usdm_TX_2021.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2021&enddate=12%2F31%2F2021&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:00.765129+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1219502,
+    "sha256": "d980fa4899dcfdab849e6dc66a5e35b270990e12b141f5bdeaa8271248dd529f"
+  },
+  {
+    "file": "raw/usdm_TX_2022.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2022&enddate=12%2F31%2F2022&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:01.926161+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1250938,
+    "sha256": "797df726df09d12e70bf345f8f38aaadf11ef5ade28f5f8b4a21e472c7d3df8e"
+  },
+  {
+    "file": "raw/usdm_TX_2023.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2023&enddate=12%2F31%2F2023&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:03.026090+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1233722,
+    "sha256": "8d0523c6f04d3a15b6a8cdb195531f0dc66469acae2737866e523edeb3eb0e0d"
+  },
+  {
+    "file": "raw/usdm_TX_2024.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1%2F1%2F2024&enddate=12%2F31%2F2024&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:04.270661+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 1239604,
+    "sha256": "175de06f103b3090e2611decaf4b486c48e28b077e7441f932bf7a70209c3b8f"
+  },
+  {
+    "file": "raw/usdm_FL_2015.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2015&enddate=12%2F31%2F2015&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:05.114547+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 320086,
+    "sha256": "fcacd73bc4063ea5963f85e570584281f1fc51bd01e02ab0b10c2102d8aa5b98"
+  },
+  {
+    "file": "raw/usdm_FL_2016.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2016&enddate=12%2F31%2F2016&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:06.037315+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 320023,
+    "sha256": "7df29570ed781fe55b6a4fb9c0dc085604146c0e817c889004e5606d796c5633"
+  },
+  {
+    "file": "raw/usdm_FL_2017.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2017&enddate=12%2F31%2F2017&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:06.832048+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 321278,
+    "sha256": "efd423f872879399747a6c495aa8f440f8acc86d46fc297b4cddad5fb6c23538"
+  },
+  {
+    "file": "raw/usdm_FL_2018.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2018&enddate=12%2F31%2F2018&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:08.152630+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 320276,
+    "sha256": "f25f5acd22f52f79efaab30d07f47b30c54e920dce2be12f12b066abde65c06b"
+  },
+  {
+    "file": "raw/usdm_FL_2019.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2019&enddate=12%2F31%2F2019&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:08.881024+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 320521,
+    "sha256": "0dc9b1eef6cb9e1d5ad8e18e7c8ceacdfd9e439fc049f5a4f91f698310ae174d"
+  },
+  {
+    "file": "raw/usdm_FL_2020.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2020&enddate=12%2F31%2F2020&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:09.645849+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 320398,
+    "sha256": "210b7d3927220e48b374e1c26bd26973dea7701a5c736f4dfc1cf75b93093951"
+  },
+  {
+    "file": "raw/usdm_FL_2021.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2021&enddate=12%2F31%2F2021&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:10.534456+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 319679,
+    "sha256": "f092dd97186e2ac6420e0a987962ef024df36dfb1aa1dd76900b87f5b4bc67ec"
+  },
+  {
+    "file": "raw/usdm_FL_2022.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2022&enddate=12%2F31%2F2022&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:11.378224+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 320836,
+    "sha256": "211e887656ae35a5299ff3eb965af3675edfc8b1666196f58a400691bae2ee80"
+  },
+  {
+    "file": "raw/usdm_FL_2023.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2023&enddate=12%2F31%2F2023&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:12.263077+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 322236,
+    "sha256": "b488f550f4a188e2c8cc78e58b2fa7cc6532468ba336d696fd0f644b75238c3f"
+  },
+  {
+    "file": "raw/usdm_FL_2024.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1%2F1%2F2024&enddate=12%2F31%2F2024&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:13.190021+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 326473,
+    "sha256": "2086fab51090aaeefd5ce2aae6fb7e2ce39e34f63d5fc965413dbfec8195d5d2"
+  },
+  {
+    "file": "raw/usdm_WA_2015.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2015&enddate=12%2F31%2F2015&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:14.130663+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 191379,
+    "sha256": "a82fcdf29c164e463238ff323ee3fdb8331e1ec6a22efa19e0b82cf07fa34ed3"
+  },
+  {
+    "file": "raw/usdm_WA_2016.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2016&enddate=12%2F31%2F2016&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:14.954640+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 186699,
+    "sha256": "e69943b11ac16e48b71bf925823bb5784b4daea14e44cbfb98f84828743f5610"
+  },
+  {
+    "file": "raw/usdm_WA_2017.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2017&enddate=12%2F31%2F2017&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:15.766714+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 186796,
+    "sha256": "b929ca0469e0a17dcdd3dcdfc9ee16da5d9d03da7bd70aafd4f9ebb48ca4a928"
+  },
+  {
+    "file": "raw/usdm_WA_2018.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2018&enddate=12%2F31%2F2018&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:16.611380+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 187244,
+    "sha256": "8a862eb598e09c0268e4162106ccaa95ee8837721cf5bfb3922bd7dedfdf0f10"
+  },
+  {
+    "file": "raw/usdm_WA_2019.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2019&enddate=12%2F31%2F2019&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:17.672340+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 187433,
+    "sha256": "0d82339178146d39f75b9370724e665b2325c82f5a36dc070756fe72d44299e1"
+  },
+  {
+    "file": "raw/usdm_WA_2020.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2020&enddate=12%2F31%2F2020&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:18.541552+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 187411,
+    "sha256": "c02ea41fd6b418dc8cbe6560671444b7276b44aee1cebe0f6d94dab48a32b008"
+  },
+  {
+    "file": "raw/usdm_WA_2021.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2021&enddate=12%2F31%2F2021&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:19.358056+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 190426,
+    "sha256": "86c6c815c70c6ef713be0b945f8240fe6a5f5e322e8f0fc19f886ca72482f73b"
+  },
+  {
+    "file": "raw/usdm_WA_2022.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2022&enddate=12%2F31%2F2022&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:20.285451+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 188072,
+    "sha256": "209204410ee910e81590c0400eef736cc1e8fef6f94c2dc848ec558ad1eb052f"
+  },
+  {
+    "file": "raw/usdm_WA_2023.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2023&enddate=12%2F31%2F2023&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:21.093280+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 187841,
+    "sha256": "f81be84b7f4f22639bbdc8448f30daabbc994a939a24c3c2f1c5789a1e74907c"
+  },
+  {
+    "file": "raw/usdm_WA_2024.csv",
+    "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1%2F1%2F2024&enddate=12%2F31%2F2024&statisticsType=1",
+    "retrieved_utc": "2026-11-11T00:22:21.912013+00:00",
+    "http_status": 200,
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 190697,
+    "sha256": "3797a167696fbac79b70627d84915520fe325de5db1b15fd58ffc4058facbf74"
+  },
+  {
+    "file": "raw/co-est2024-alldata.csv",
+    "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv",
+    "retrieved_utc": "2026-11-11T00:22:22.466520+00:00",
+    "http_status": 200,
+    "content_type": "text/csv",
+    "bytes": 1769182,
+    "sha256": "abcc8720d669e793bbfdcd440eeec37a78db3b452adbe4ccd1eadf7c72b522b9"
+  },
+  {
+    "file": "raw/2024_Gaz_counties_national.zip",
+    "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip",
+    "retrieved_utc": "2026-11-11T00:22:22.943390+00:00",
+    "http_status": 200,
+    "content_type": "application/zip",
+    "bytes": 141679,
+    "sha256": "3c337402b5c6e8d5aa26b4278ccf4edc8989f2683765b3ffbf22296cdb2df3a0"
+  },
+  {
+    "file": "raw/cb_2024_us_county_500k.zip",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+    "retrieved_utc": "2026-11-11T00:22:33.383376+00:00",
+    "http_status": 200,
+    "content_type": "application/zip",
+    "bytes": 11626066,
+    "sha256": "da4051717caec55c75e3748c3608c2a3dbde8d1ff401bbaf4f952e3c3fb63ef1"
+  }
+]

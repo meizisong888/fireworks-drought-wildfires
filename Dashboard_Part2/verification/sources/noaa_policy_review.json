@@ -1,0 +1,8 @@
+{
+  "url": "https://www.noaa.gov/office-education/outreach-communication/faq",
+  "review_date": "2026-10-29",
+  "method": "Opened and read using the web browsing tool; direct urllib retrieval returned HTTP 403.",
+  "section": "Can I use NOAA content in a product I am developing?",
+  "finding": "NOAA generally permits reuse of its own public-domain content with attribution. Check credits for third-party material. Do not claim ownership, imply endorsement, or present edited material as official NOAA content.",
+  "scope": "Applies to the evaluated NOAA-produced US station observations, not an assertion that every international GHCNd input has identical rights."
+}

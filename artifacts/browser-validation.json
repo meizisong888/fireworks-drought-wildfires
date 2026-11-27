@@ -1,0 +1,34 @@
+{
+  "checks": [
+    "Initial load, local dependencies, fixed headline and Dana default",
+    "Hover, keyboard focus, arrow navigation and Escape tooltips",
+    "County click, reporting agency and Oglala Lakota yearly counts 30/12/0/11",
+    "Record loading and actual CSV download with IDs, FIPS, placement and agencies",
+    "Actual PNG export (chart, current scope, takeaway and caveats)",
+    "Copied permalink and refresh preserve filters under /demo-repo/",
+    "Rendered state/year totals agree with raw source: MT full, WY 2024, CA 2020, SD leap-year 2016",
+    "County placement sensitivity, independent state totals, acres switch, minimum-size filter and model scope",
+    "Population/area rates reproduce E5 (SD 10.99 and 1.32); state chart drills into counties",
+    "Recorded zero vs unsupported state vs single-year model vs CA non-estimable; full nine-state model",
+    "Visible anomaly toggle reconciles 7,467 records; historic Connecticut counties do not receive false median",
+    "Full calendar, leap-day denominator, unavailable non-leap February 29 and New Year semantics",
+    "Browser-decoded aggregates conserve raw counts and acres for all 49 states/DC",
+    "No page or chart-label horizontal overflow at 1440, 1280, 768, 390 and 320 pixels",
+    "Invalid permalink values are sanitized; Reset restores valid defaults",
+    "No unresolved browser errors, failed resource requests or external runtime requests",
+    "Intentional data-load failure has explicit error state and disabled controls"
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "externalRequests": [],
+  "browser": "Playwright Chromium headless",
+  "subpath": "/demo-repo/",
+  "viewports": [
+    1440,
+    1280,
+    768,
+    390,
+    320
+  ],
+  "intentionalErrorTest": "503 metadata response: alert displayed; controls disabled"
+}

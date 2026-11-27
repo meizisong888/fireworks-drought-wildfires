@@ -1,0 +1,5 @@
+.venv/
+.venv-browser/
+__pycache__/
+*.pyc
+artifacts/recording-tmp/

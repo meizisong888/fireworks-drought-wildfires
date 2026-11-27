@@ -1,0 +1,9 @@
+subset,fires,share_fires_jul1_7,share_acres_jul1_7,median_ac_jul1_7,median_ac_rest
+All records,7467,0.497,0.072,0.1,0.2
+Excluding WV and NY (cause-timing anomaly),7132,0.52,0.08,0.1,0.2
+Excluding possible cross-system duplicates,7442,0.495,0.072,0.1,0.2
+"Excluding fires of 1,000 ac or more",7457,0.497,0.213,0.1,0.2
+"Excluding WV/NY and fires of 1,000 ac or more",7124,0.52,0.357,0.1,0.2
+2015–2020 (legacy reporting systems),4715,0.485,0.033,0.1,0.2
+"2021–2024 (InFORM, complete FIPS)",2752,0.517,0.451,0.1,0.2
+"2021–2024 excluding fires of 1,000 ac or more",2749,0.517,0.213,0.1,0.2
