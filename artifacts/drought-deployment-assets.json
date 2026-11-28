@@ -1,7 +1,7 @@
 {
   "url": "https://meizisong888.github.io/fireworks-drought-wildfires/",
-  "implementationCommit": "d4088f3e02ad7161801d9ca125ab695d761dc1f8",
-  "deploymentRun": 46088658896,
+  "implementationCommit": "33262a91b0a38ada4d561f475a22d6a731b78eb2",
+  "deploymentRun": 46088949042,
   "files": [
     {
       "path": "index.html",
@@ -18,7 +18,7 @@
     {
       "path": "assets/js/app.js",
       "httpStatus": 200,
-      "sha256": "d7b5bbb32d3133476880fdd1ed4b52a53af0d80d98d3132ac29ebddfebc801dd",
+      "sha256": "688ad96bd683392b2ac2c955b2f36a1fa46a72044dd073d6e1825383713cf6ec",
       "matchesLocal": true
     },
     {
