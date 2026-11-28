@@ -131,7 +131,7 @@ function renderDrought(){
   if(issues.length){$('drought-status').hidden=false;text('drought-status',issues.join(' '));}
   if(dry.value!==null&&other.value!==null){
     text('drought-takeaway',dry.n===0&&other.n===0?
-      `No matching reported fires in the selected county-years. Both groups average 0; this does not establish that no fires occurred or that there was no risk.`:
+      `${annual.every(r=>r.d1!==null&&r.n!==null)?'No matching reported fires in the selected county-years.':'No matching reported fires in the county-years used for these averages. Years with unavailable data are excluded; see the annual table.'} Both groups average 0; this does not establish that no fires occurred or that there was no risk.`:
       `In ${selected.label}, the selected dry years averaged ${number(dry.value)} reported fireworks fires during July 1–7, compared with ${number(other.value)} in other years. Difference (Dry − Other): ${signed(dry.value-other.value)} reported fires per week.`);
   }else{
     const available=groups.find(g=>g.value!==null);

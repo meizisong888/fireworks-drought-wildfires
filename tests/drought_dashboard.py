@@ -150,13 +150,13 @@ def main():
 
         # TEST FIXTURES: the supplied real snapshot has no missing July assessment.
         # Intercept responses only in isolated test pages, never change site files.
-        for kind in ['missing-assessment','invalid-date','missing-fire-coverage']:
+        for kind in ['missing-assessment','invalid-date','missing-fire-coverage','zero-groups-with-excluded-records']:
             fixture=copy.deepcopy(drought)
             if kind=='missing-fire-coverage':fixture['fireCoverage']=[r for r in fixture['fireCoverage'] if r!=['CA',2022]]
             else:
                 for r in fixture['assessments']:
-                    if r[0]=='06025' and r[1]==2022:
-                        if kind=='missing-assessment':r[2]=None;r[3]=None
+                    if r[0]=='06025' and (r[1]==2022 or kind=='zero-groups-with-excluded-records' and r[1]==2024):
+                        if kind in ['missing-assessment','zero-groups-with-excluded-records']:r[2]=None;r[3]=None
                         else:r[2]='20220620' # too old and not Tuesday
             isolated=context.new_page()
             isolated.route('**/drought.json',lambda route:route.fulfill(status=200,content_type='application/json',body=json.dumps(fixture)))
@@ -167,6 +167,10 @@ def main():
             dry=isolated.locator('.drought-bar[data-group=Dry]')
             assert dry.get_attribute('data-value')=='0' # valid 2021 only, n=0; excludes 2022
             if kind!='missing-fire-coverage':assert 'Unavailable\tUnavailable\t1' in second
+            if kind=='zero-groups-with-excluded-records':
+                assert isolated.locator('.drought-bar[data-group=Other]').get_attribute('data-value')=='0'
+                expect(isolated.locator('#drought-takeaway')).to_contain_text('county-years used for these averages')
+                expect(isolated.locator('#drought-takeaway')).not_to_contain_text('No matching reported fires in the selected county-years.')
             isolated.close()
         passed('Labelled missing-assessment, invalid-date and missing-fire-coverage test fixtures remain unavailable and are excluded from means')
 

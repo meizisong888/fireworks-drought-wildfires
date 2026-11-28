@@ -124,6 +124,8 @@ Desktop/mobile screenshots and the exported PNG were actually opened for visual 
 7. **Coverage assumption during this revision.** An initial check expected an observed all-cause row for every national state-year. The source actually has 485 of 490 such rows. The drought coverage file therefore uses the observed rows for the nine covered states only (all 90 are present), and unknown fire coverage remains unavailable instead of being inferred as zero.
 8. **Zero-marker and fixture checks.** A new browser assertion caught a missing CSS class on the chart’s zero baseline markers; the class was added and the suite passed. A separate test fixture callback incorrectly received Playwright’s Request argument as its JSON body; the callback was corrected. This was test code, not a failure of the deployed source data.
 
+9. **Zeros after exclusions.** An additional missing-assessment fixture keeps fire records in excluded years while both valid groups average zero. The takeaway now says “county-years used for these averages” in that case, so it cannot imply that every selected year had no records. The ordinary complete-coverage zero case retains its original wording.
+
 ## Known limits and next improvements
 
 - No causal identification, current danger forecast, ban-effect estimate, staffing recommendation, or adjustment for fireworks consumption is supported. The two means do not control other differences between years, and no significance test or uncertainty interval is claimed.
