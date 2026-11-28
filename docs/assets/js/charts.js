@@ -70,21 +70,31 @@ export function horizontal(id,series,{title,unit,selected,onClick,describe,count
   groups.append('text').attr('x',d=>x(d.value)+8).attr('y',small?37:21).attr('fill',COLORS.ink).attr('font-size',12).attr('font-weight',600).text(d=>number(d.value));
   interactive(groups,describe,onClick);
 }
-export function forest(id,models,selected){
-  const compact=document.getElementById(id).getBoundingClientRect().width<550;
-  const {svg,width,height}=frame(id,models.length*51+100,'Adjusted drought difference with 95% bootstrap intervals');
-  const m={left:compact?40:70,right:compact?25:120,top:27,bottom:58};
-  const lo=Math.min(-.1,d3.min(models,d=>d.low??0)),hi=Math.max(.1,d3.max(models,d=>d.high??0));
-  const x=d3.scaleLinear().domain([lo,hi]).nice().range([m.left,width-m.right]);
-  svg.append('line').attr('x1',x(0)).attr('x2',x(0)).attr('y1',15).attr('y2',height-m.bottom).attr('stroke',COLORS.muted).attr('stroke-dasharray','4 4');
-  svg.append('text').attr('x',x(0)).attr('y',12).attr('font-size',11).attr('text-anchor','middle').attr('fill',COLORS.muted).text('No difference');
-  svg.append('g').attr('class','axis').attr('transform',`translate(0,${height-m.bottom})`).call(d3.axisBottom(x).ticks(compact?4:7));
-  svg.append('text').attr('class','axis-label').attr('x',m.left).attr('y',height-12).text(compact?'Fires / county-year (dry − other)':'Adjusted difference in reported July 1–7 fires per county-year (dry − other years)');
-  const groups=svg.selectAll('.interval').data(models).join('g').attr('class','interval').attr('transform',(d,i)=>`translate(0,${m.top+18+i*51})`);
-  groups.append('text').attr('x',m.left-14).attr('text-anchor','end').attr('y',4).attr('font-size',12).attr('fill',COLORS.ink).attr('font-weight',600).text(d=>d.state);
-  groups.filter(d=>d.estimate!==null).append('line').attr('x1',d=>x(d.low)).attr('x2',d=>x(d.high)).attr('stroke',d=>d.state===selected?COLORS.orange:COLORS.teal).attr('stroke-width',4);
-  groups.filter(d=>d.estimate!==null).append('circle').attr('cx',d=>x(d.estimate)).attr('r',6).attr('fill',d=>d.state===selected?COLORS.orange:COLORS.ink).attr('stroke','white').attr('stroke-width',2);
-  groups.append('text').attr('x',compact?m.left:width-m.right+12).attr('y',compact?22:4).attr('font-size',11).attr('fill',COLORS.muted).text(d=>d.estimate===null?'Not estimable':`${number(d.estimate)} [${number(d.low)}, ${number(d.high)}]`);
-  groups.append('rect').attr('x',m.left).attr('y',-15).attr('width',width-m.left-m.right).attr('height',40).attr('fill','transparent');
-  interactive(groups,d=>`${d.state}: ${d.estimate===null?'not estimable':`${number(d.estimate)} additional fires per county-year\n95% interval: ${number(d.low)} to ${number(d.high)}`}\n${integer(d.fires)} matched fires · ${integer(d.countyYears)} county-years\n${d.omittedFires} July-week fires excluded: unknown county`);
+export function droughtBars(id,groups,title){
+  const {svg,width,height}=frame(id,355,title),compact=width<550;
+  const m={left:48,right:18,top:64,bottom:86},bottom=height-m.bottom;
+  const x=d3.scaleBand().domain(groups.map(g=>g.key)).range([m.left,width-m.right]).padding(.45);
+  const maximum=d3.max(groups,g=>g.value)??0;
+  const y=d3.scaleLinear().domain([0,maximum||1]).nice().range([bottom,m.top]);
+  grid(svg,y,width,m.left,m.right);
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.left},0)`).call(d3.axisLeft(y).ticks(4).tickSize(0).tickPadding(8));
+  const unit=svg.append('text').attr('class','axis-label').attr('x',m.left).attr('y',16);
+  if(compact){unit.append('tspan').text('Average reported fires');unit.append('tspan').attr('x',m.left).attr('dy',16).text('per July 1–7 week');}
+  else unit.text('Average reported fires per July 1–7 week');
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${bottom})`).call(d3.axisBottom(x).tickFormat(k=>`${k} years`).tickSize(0).tickPadding(16));
+  const valid=groups.filter(g=>g.value!==null),missing=groups.filter(g=>g.value===null);
+  svg.selectAll('.drought-bar').data(valid).join('rect').attr('class','drought-bar').attr('data-group',g=>g.key).attr('data-value',g=>g.value)
+    .attr('x',g=>x(g.key)).attr('y',g=>y(g.value)).attr('width',x.bandwidth()).attr('height',g=>bottom-y(g.value)).attr('rx',3).attr('fill',g=>g.key==='Dry'?COLORS.orange:COLORS.ink);
+  svg.selectAll('.drought-value').data(valid).join('text').attr('class','drought-value').attr('x',g=>x(g.key)+x.bandwidth()/2).attr('y',g=>y(g.value)-12).attr('text-anchor','middle').attr('font-size',23).attr('font-weight',750).attr('fill',COLORS.ink).text(g=>number(g.value));
+  // An observed zero has a labelled baseline marker; an absent group has neither.
+  svg.selectAll('.drought-zero').data(valid.filter(g=>g.value===0)).join('line').attr('class','drought-zero').attr('x1',g=>x(g.key)).attr('x2',g=>x(g.key)+x.bandwidth()).attr('y1',bottom).attr('y2',bottom).attr('stroke',g=>g.key==='Dry'?COLORS.orange:COLORS.ink).attr('stroke-width',3);
+  const unavailable=svg.selectAll('.drought-missing').data(missing).join('text').attr('class','drought-missing').attr('x',g=>x(g.key)+x.bandwidth()/2).attr('y',bottom-65).attr('text-anchor','middle').attr('font-size',compact?11:14).attr('fill',COLORS.muted);
+  unavailable.append('tspan').text('No comparison');unavailable.append('tspan').attr('x',g=>x(g.key)+x.bandwidth()/2).attr('dy',18).text('years');
+  for(const g of groups){
+    const center=x(g.key)+x.bandwidth()/2;
+    svg.append('text').attr('x',center).attr('y',bottom+46).attr('text-anchor','middle').attr('font-size',12).attr('fill',COLORS.muted).text(`${g.years.length} year${g.years.length===1?'':'s'}`);
+    svg.append('text').attr('x',center).attr('y',bottom+65).attr('text-anchor','middle').attr('font-size',compact?10:12).attr('fill',COLORS.muted).text(g.value===null?'Average unavailable':`${integer(g.n)} reported fires`);
+  }
+  const hits=svg.selectAll('.drought-hit').data(groups).join('rect').attr('class','drought-hit').attr('x',g=>x(g.key)-8).attr('y',m.top-15).attr('width',x.bandwidth()+16).attr('height',bottom-m.top+28).attr('fill','transparent');
+  interactive(hits,g=>`${g.label}: ${g.value===null?'No comparison years':`${number(g.value)} average reported fires per July 1–7 week\n${g.years.length} years · ${integer(g.n)} reported fires\nYears: ${g.years.join(', ')}`}`);
 }

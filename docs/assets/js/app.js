@@ -1,5 +1,5 @@
-import {defaults,periods,periodLabel,sizeLabels,number,integer,pct,signed,sum,parseState,stateSearch,getJSON,loadData,dailySelection,timeSummary,calendarSeries,geoSelection,countySummary,stateSummary} from './data.js';
-import {columns,horizontal,forest,empty,hideTip} from './charts.js';
+import {defaults,periods,periodLabel,sizeLabels,number,integer,pct,signed,sum,parseState,stateSearch,getJSON,loadData,dailySelection,timeSummary,calendarSeries,geoSelection,countySummary,stateSummary,droughtComparison} from './data.js';
+import {columns,horizontal,droughtBars,empty,hideTip} from './charts.js';
 const $=id=>document.getElementById(id), d3=window.d3;
 let data,state,recordRows=[],recordCache=new Map(),recordVersion=0,toastTimer,resizeTimer;
 const month=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -100,21 +100,44 @@ function renderCountyDetail(chosen,counties){
   table('county-history',['Year','Reported fires','Reported acres','Reporting era'],rows.map(r=>[r.key,integer(r.n),number(r.acres),+r.key>=2021?'InFORM':'Legacy / transition']),r=>r[0]==='2021'?'era-start':'');
 }
 function renderDrought(){
-  const supported=['full','recent'].includes(state.period),models=supported?data.drought.models[state.period]:[];
-  const selected=models.filter(r=>state.state==='ALL'||r.state===state.state);
-  text('drought-scope',`${stateName()} · ${periodLabel(state.period)} · July 1–7 · All fire sizes (fixed model scope) · reported fires, through 2024`);
-  $('drought-sample').replaceChildren();
-  if(!supported){empty('drought-chart','No adjusted estimate for a single year','County and year adjustment needs repeated years. Only the two validated model periods, 2015–2024 and 2021–2024, are available. The selected year is not silently replaced.',{label:'Use 2021–2024 across the dashboard',run:()=>change({period:'recent'})});text('drought-takeaway','No data for this model selection. A single-year association would not reproduce the final comparison method.');}
-  else if(!selected.length){empty('drought-chart','No drought data for this state','The downloaded drought panel covers CA, CO, FL, MT, ND, SD, TX, WA and WY. A state outside this list is not a zero-drought state.');text('drought-takeaway','This state remains available in the fire timing and geography views. No drought estimate is supplied.');}
-  else if(selected.length===1&&selected[0].estimate===null){empty('drought-chart','Not estimable: California, 2021–2024','Dry status varies only between years, so the year adjustment absorbs all of that variation. This is not an estimated effect of zero.');text('drought-takeaway','Use the full 2015–2024 period to inspect the estimable California comparison.');}
-  else {
-    forest('drought-chart',selected,state.state);
-    if(selected.length>1)text('drought-takeaway',state.period==='full'?'All nine 95% intervals include zero. The final full-period analysis does not identify a consistent association after accounting for county and year differences.':'Sensitivity period: CO’s interval is positive and FL’s is negative; the other estimable intervals cross zero. CA is not estimable. These are exploratory comparisons without a multiple-testing correction.');
-    else {const r=selected[0];text('drought-takeaway',`${stateName()}: ${signed(r.estimate)} reported fires per county-year in dry versus other years, after adjustment (95% interval ${signed(r.low)} to ${signed(r.high)}). ${r.low<=0&&r.high>=0?'The interval spans zero; the direction is unresolved.':'This sensitivity-period interval excludes zero; it does not establish a causal effect or a consistent pattern across states.'}`);}
+  const {counties,selected,unplaced}=droughtComparison(data,state);
+  const control=$('drought-county');control.disabled=!selected;
+  control.replaceChildren(...(selected?counties.map(c=>option(c.key,c.label)):[option('',state.state==='ALL'?'Choose one covered state':'No counties in drought coverage')]));
+  $('drought-annual').hidden=!selected;$('drought-status').hidden=true;
+  text('drought-groups','');text('drought-coverage','');$('drought-year-table').replaceChildren();
+  if(!selected){
+    text('drought-scope',`${activeScope()} · July 1–7 only`);
+    empty('drought-chart',state.state==='ALL'?'Choose a state to compare one county':'No drought data for this state',
+      'Downloaded county assessments cover CA, CO, FL, MT, ND, SD, TX, WA and WY in 2015–2024. Use the shared State control to choose one of these states.');
+    text('drought-takeaway','No county comparison is available for this selection. Missing coverage is not a zero count or a zero drought percentage.');
+    return;
   }
-  if(selected.length){for(const [v,label]of[[sum(selected,'fires'),'Matched July-week fires'],[sum(selected,'countyYears'),'Observed county-years'],[sum(selected,'dryCountyYears'),'Dry county-years (D1+ ≥50%)'],[sum(selected,'omittedFires'),'Fires excluded: unknown county']]){const box=document.createElement('div'),strong=document.createElement('strong'),span=document.createElement('span');strong.textContent=integer(v);span.textContent=label;box.append(strong,span);$('drought-sample').append(box);}}
-  const modelRows=Object.entries(data.drought.models).flatMap(([period,rows])=>rows.map(r=>[periodLabel(period),r.state,integer(r.countyYears),integer(r.fires),r.estimate===null?'Not estimable':signed(r.estimate),r.estimate===null?'Unavailable':`${signed(r.low)} to ${signed(r.high)}`,String(r.omittedFires)]));
-  table('model-table',['Fixed model period','State','County-years','Matched fires','Adjusted difference','95% interval','Excluded fires'],modelRows);
+  state.droughtCounty=selected.key;control.value=selected.key;
+  text('drought-scope',`${selected.label}, ${stateName()} · ${periodLabel(state.period)} · July 1–7 only · ${sizeLabels[state.size]} · reported + coordinate-placed counties`);
+  const {annual,groups}=selected,[dry,other]=groups;
+  droughtBars('drought-chart',groups,`${selected.label}: average reported July 1–7 fires in dry and other years`);
+  text('drought-groups',groups.map(g=>`${g.label}: ${g.years.length?`${g.years.length} year${g.years.length===1?'':'s'} · ${integer(g.n)} reported fires · years ${g.years.join(', ')}`:'No comparison years'}.`).join(' '));
+  table('drought-year-table',['Year','County area in D1+ drought (%)','Group','Reported July 1–7 fires'],annual.map(r=>[
+    String(r.year),r.d1===null?'Unavailable':number(r.d1),r.group,r.n===null?'Unavailable':integer(r.n)]));
+  const missingAssessment=annual.filter(r=>r.d1===null).map(r=>r.year),missingFire=annual.filter(r=>r.n===null).map(r=>r.year);
+  const issues=[];
+  if(annual.length===1)issues.push('Only one year is selected. A cross-year comparison needs both Dry and Other years.');
+  if(!dry.years.length||!other.years.length){
+    for(const g of groups.filter(g=>!g.years.length))issues.push(`${g.label}: No comparison years with valid drought and fire-data coverage.`);
+    issues.push('Expand Discovery year(s) or choose another county.');
+  }
+  if(missingAssessment.length)issues.push(`Unavailable drought assessments: ${missingAssessment.join(', ')}. These years do not enter either group average.`);
+  if(missingFire.length)issues.push(`Unavailable fire-data coverage: ${missingFire.join(', ')}. These counts are not assumed to be zero.`);
+  if(issues.length){$('drought-status').hidden=false;text('drought-status',issues.join(' '));}
+  if(dry.value!==null&&other.value!==null){
+    text('drought-takeaway',dry.n===0&&other.n===0?
+      `No matching reported fires in the selected county-years. Both groups average 0; this does not establish that no fires occurred or that there was no risk.`:
+      `In ${selected.label}, the selected dry years averaged ${number(dry.value)} reported fireworks fires during July 1–7, compared with ${number(other.value)} in other years. Difference (Dry − Other): ${signed(dry.value-other.value)} reported fires per week.`);
+  }else{
+    const available=groups.find(g=>g.value!==null);
+    text('drought-takeaway',available?`In ${selected.label}, ${available.label.toLowerCase()} averaged ${number(available.value)} reported fireworks fires during July 1–7. The other group has no comparison years; no difference is calculated.`:'There are no years with both a valid drought assessment and known fire-data coverage in this selection. The annual table shows what is unavailable.');
+  }
+  text('drought-coverage',`Matching rule: reported county codes take priority; coordinate-placed records are included. ${integer(selected.placed)} of ${integer(selected.n)} matching county records were coordinate-placed. Across ${stateName()} in the same years, July window and size filter, ${integer(unplaced)} reported fires have no usable county and are excluded from county comparisons. Missing reporting is not corrected by the recorded-zero counts.`);
 }
 async function renderRecords(){
   const version=++recordVersion;$('download-records').disabled=true;recordRows=[];
@@ -157,7 +180,7 @@ async function exportPNG(id){
     canvas.width=width*2;canvas.height=(125+scopes.length*22+vb.height*factor+captions.length*23)*2;ctx.scale(2,2);ctx.fillStyle='white';ctx.fillRect(0,0,canvas.width/2,canvas.height/2);
     ctx.fillStyle='#172e38';ctx.font='bold 26px Arial';ctx.fillText(heading,30,42);ctx.font='16px Arial';scopes.forEach((line,i)=>ctx.fillText(line,30,72+i*22));
     const chartY=85+scopes.length*22;ctx.drawImage(image,30,chartY,width-60,vb.height*factor);ctx.font='16px Arial';ctx.fillStyle='#52636a';captions.forEach((line,i)=>ctx.fillText(line,30,chartY+vb.height*factor+30+i*23));
-    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw new Error('PNG generation failed');saveBlob(blob,`fireworks-${id}-${state.state}-${state.period}.png`);notify('Chart exported with its filter scope and caveats.');
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw new Error('PNG generation failed');saveBlob(blob,`fireworks-${id}-${state.state}-${state.period}${id==='drought-chart'?'-'+state.droughtCounty:''}.png`);notify('Chart exported with its filter scope and caveats.');
   }finally{URL.revokeObjectURL(chartURL);}
 }
 function wire(){
@@ -165,6 +188,7 @@ function wire(){
   $('period').addEventListener('change',e=>change({period:e.target.value}));$('size').addEventListener('change',e=>change({size:+e.target.value}));
   $('include-anomalies').addEventListener('change',e=>change({anomalies:e.target.checked,...(!e.target.checked&&['WV','NY'].includes(state.state)?{state:'SD',county:''}:{})}));
   $('include-placed').addEventListener('change',e=>change({placed:e.target.checked}));$('county').addEventListener('change',e=>change({county:e.target.value}));
+  $('drought-county').addEventListener('change',e=>change({droughtCounty:e.target.value}));
   $('geo-window').addEventListener('change',e=>change({window:e.target.value}));$('geo-metric').addEventListener('change',e=>change({metric:e.target.value}));
   document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>change({time:b.dataset.time})));
   document.querySelectorAll('[data-geo]').forEach(b=>b.addEventListener('click',()=>change({geo:b.dataset.geo,metric:b.dataset.geo==='states'?'population':'count',...(b.dataset.geo==='counties'&&state.state==='ALL'?{state:'SD',county:''}:{})})));

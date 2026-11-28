@@ -1,0 +1,944 @@
+{
+  "url": "/demo-repo/",
+  "checks": [
+    "Stable SD default is Buffalo; all 66 covered counties, including zero-record counties, are selectable",
+    "Drought county selection is isolated; only-Other years show their mean and an absent Dry group",
+    "Full period retains valid county; 98 placed records and one unplaced state record accounted for; geography controls do not alter drought",
+    "Dry/Other means and annual counts match source for full period and all four minimum-size filters",
+    "California Imperial: D1+ 100/100/0/0, fires 0/1/0/1, both group means 0.5; no former model UI",
+    "Drought bar hover/keyboard data and share-link reload restore the new independent county",
+    "Actual drought PNG contains county, filters, group years and causal/seasonal caveats",
+    "Two observed zero groups, one selected year, and uncovered state have distinct correct displays",
+    "Labelled missing-assessment, invalid-date and missing-fire-coverage test fixtures remain unavailable and are excluded from means",
+    "Comparison, one-group and zero-group layouts fit 1280/768/390/320 pixel widths",
+    "Reset restores documented default; original headline, timing totals and county chart remain intact",
+    "No browser console/page errors or failed ordinary resource requests"
+  ],
+  "verifiedSourceComparisons": [
+    {
+      "state": "SD",
+      "county": "46017",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 0,
+      "annual": [
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2022,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 1
+        },
+        {
+          "year": 2023,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 2
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2021,
+            2023
+          ],
+          "n": 3,
+          "mean": 1.5
+        },
+        "Other": {
+          "years": [
+            2022,
+            2024
+          ],
+          "n": 1,
+          "mean": 0.5
+        }
+      }
+    },
+    {
+      "state": "SD",
+      "county": "46102",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 0,
+      "annual": [
+        {
+          "year": 2021,
+          "d1": 2.54,
+          "group": "Other",
+          "n": 30
+        },
+        {
+          "year": 2022,
+          "d1": 34.68,
+          "group": "Other",
+          "n": 12
+        },
+        {
+          "year": 2023,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 11
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [],
+          "n": 0,
+          "mean": null
+        },
+        "Other": {
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "n": 53,
+          "mean": 13.25
+        }
+      }
+    },
+    {
+      "state": "SD",
+      "county": "46102",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 0,
+      "annual": [
+        {
+          "year": 2015,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 10
+        },
+        {
+          "year": 2016,
+          "d1": 29.37,
+          "group": "Other",
+          "n": 30
+        },
+        {
+          "year": 2017,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 34
+        },
+        {
+          "year": 2018,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 21
+        },
+        {
+          "year": 2019,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 3
+        },
+        {
+          "year": 2020,
+          "d1": 72.29,
+          "group": "Dry",
+          "n": 57
+        },
+        {
+          "year": 2021,
+          "d1": 2.54,
+          "group": "Other",
+          "n": 30
+        },
+        {
+          "year": 2022,
+          "d1": 34.68,
+          "group": "Other",
+          "n": 12
+        },
+        {
+          "year": 2023,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 11
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2020
+          ],
+          "n": 57,
+          "mean": 57.0
+        },
+        "Other": {
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "n": 151,
+          "mean": 16.77777777777778
+        }
+      }
+    },
+    {
+      "state": "SD",
+      "county": "46017",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 0,
+      "annual": [
+        {
+          "year": 2015,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 1
+        },
+        {
+          "year": 2016,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 8
+        },
+        {
+          "year": 2017,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 17
+        },
+        {
+          "year": 2018,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 2
+        },
+        {
+          "year": 2019,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2020,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2022,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 1
+        },
+        {
+          "year": 2023,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 2
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2017,
+            2021,
+            2023
+          ],
+          "n": 20,
+          "mean": 6.666666666666667
+        },
+        "Other": {
+          "years": [
+            2015,
+            2016,
+            2018,
+            2019,
+            2020,
+            2022,
+            2024
+          ],
+          "n": 12,
+          "mean": 1.7142857142857142
+        }
+      }
+    },
+    {
+      "state": "SD",
+      "county": "46017",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 0.25,
+      "annual": [
+        {
+          "year": 2015,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2016,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2017,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2018,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2019,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2020,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2022,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2023,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2017,
+            2021,
+            2023
+          ],
+          "n": 3,
+          "mean": 1.0
+        },
+        "Other": {
+          "years": [
+            2015,
+            2016,
+            2018,
+            2019,
+            2020,
+            2022,
+            2024
+          ],
+          "n": 0,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "state": "SD",
+      "county": "46017",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 1,
+      "annual": [
+        {
+          "year": 2015,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2016,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2017,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 0
+        },
+        {
+          "year": 2018,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2019,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2020,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2022,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2023,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 0
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2017,
+            2021,
+            2023
+          ],
+          "n": 1,
+          "mean": 0.3333333333333333
+        },
+        "Other": {
+          "years": [
+            2015,
+            2016,
+            2018,
+            2019,
+            2020,
+            2022,
+            2024
+          ],
+          "n": 0,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "state": "SD",
+      "county": "46017",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 10,
+      "annual": [
+        {
+          "year": 2015,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2016,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2017,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 0
+        },
+        {
+          "year": 2018,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2019,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2020,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2022,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2023,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 0
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2017,
+            2021,
+            2023
+          ],
+          "n": 1,
+          "mean": 0.3333333333333333
+        },
+        "Other": {
+          "years": [
+            2015,
+            2016,
+            2018,
+            2019,
+            2020,
+            2022,
+            2024
+          ],
+          "n": 0,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "state": "SD",
+      "county": "46017",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 0,
+      "annual": [
+        {
+          "year": 2015,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 1
+        },
+        {
+          "year": 2016,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 8
+        },
+        {
+          "year": 2017,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 17
+        },
+        {
+          "year": 2018,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 2
+        },
+        {
+          "year": 2019,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2020,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2022,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 1
+        },
+        {
+          "year": 2023,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 2
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2017,
+            2021,
+            2023
+          ],
+          "n": 20,
+          "mean": 6.666666666666667
+        },
+        "Other": {
+          "years": [
+            2015,
+            2016,
+            2018,
+            2019,
+            2020,
+            2022,
+            2024
+          ],
+          "n": 12,
+          "mean": 1.7142857142857142
+        }
+      }
+    },
+    {
+      "state": "CA",
+      "county": "06025",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 0,
+      "annual": [
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 0
+        },
+        {
+          "year": 2022,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2023,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 1
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2021,
+            2022
+          ],
+          "n": 1,
+          "mean": 0.5
+        },
+        "Other": {
+          "years": [
+            2023,
+            2024
+          ],
+          "n": 1,
+          "mean": 0.5
+        }
+      }
+    },
+    {
+      "state": "CA",
+      "county": "06025",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 0,
+      "annual": [
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 0
+        },
+        {
+          "year": 2022,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 1
+        },
+        {
+          "year": 2023,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 1
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2021,
+            2022
+          ],
+          "n": 1,
+          "mean": 0.5
+        },
+        "Other": {
+          "years": [
+            2023,
+            2024
+          ],
+          "n": 1,
+          "mean": 0.5
+        }
+      }
+    },
+    {
+      "state": "CA",
+      "county": "06001",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "minimumSize": 0,
+      "annual": [
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 0
+        },
+        {
+          "year": 2022,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 0
+        },
+        {
+          "year": 2023,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        },
+        {
+          "year": 2024,
+          "d1": 0.0,
+          "group": "Other",
+          "n": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2021,
+            2022
+          ],
+          "n": 0,
+          "mean": 0.0
+        },
+        "Other": {
+          "years": [
+            2023,
+            2024
+          ],
+          "n": 0,
+          "mean": 0.0
+        }
+      }
+    },
+    {
+      "state": "CA",
+      "county": "06025",
+      "years": [
+        2021
+      ],
+      "minimumSize": 0,
+      "annual": [
+        {
+          "year": 2021,
+          "d1": 100.0,
+          "group": "Dry",
+          "n": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2021
+          ],
+          "n": 0,
+          "mean": 0.0
+        },
+        "Other": {
+          "years": [],
+          "n": 0,
+          "mean": null
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "failedResources": [],
+  "fixtures": "Missing-data cases are isolated intercepted test responses; not deployed data."
+}

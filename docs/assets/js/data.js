@@ -1,4 +1,4 @@
-export const defaults = {state:'SD', period:'recent', size:0, anomalies:false, time:'july', geo:'counties', window:'july', metric:'count', placed:true, county:''};
+export const defaults = {state:'SD', period:'recent', size:0, anomalies:false, time:'july', geo:'counties', window:'july', metric:'count', placed:true, county:'', droughtCounty:''};
 export const periods = value => value === 'full' ? Array.from({length:10},(_,i)=>2015+i) : value === 'recent' ? [2021,2022,2023,2024] : [+value];
 export const periodLabel = value => value === 'full' ? '2015–2024' : value === 'recent' ? '2021–2024' : value;
 export const sizeLabels = ['All reported sizes','≥0.25 acre','≥1 acre','≥10 acres'];
@@ -15,6 +15,7 @@ export function parseState(search, meta){
   for(const k of ['anomalies','placed']) if(p.has(k)) s[k]=p.get(k)==='1';
   for(const [k,allowed] of Object.entries({time:['july','year','newyear'],geo:['counties','states'],window:['july','all'],metric:['count','acres','population','area']})) if(allowed.includes(p.get(k))) s[k]=p.get(k);
   if(/^\d{5}$/.test(p.get('county')||'')) s.county=p.get('county');
+  if(/^\d{5}$/.test(p.get('droughtCounty')||'')) s.droughtCounty=p.get('droughtCounty');
   if(['WV','NY'].includes(s.state)) s.anomalies=true;
   if(s.state==='ALL') s.geo='states';
   if(s.geo==='counties' && !['count','acres'].includes(s.metric)) s.metric='count';
@@ -65,4 +66,37 @@ export function stateSummary(data,s){
   for(const r of rows){const x=lookup.get(r.state);x.n+=r.n;x.acres+=r.acres;}
   for(const x of states){x.value=s.metric==='acres'?x.acres:s.metric==='population'?x.n/years/x.population*1e5:s.metric==='area'?x.n/years/x.area*1000:x.n;}
   return states.sort((a,b)=>b.value-a.value||a.label.localeCompare(b.label));
+}
+
+// A recorded zero is inserted only when this state/year is covered by the
+// complete retrieved fire extract. Missing assessments are never "Other".
+export function droughtComparison(data,s){
+  const years=periods(s.period),coverage=new Set(data.drought.fireCoverage.map(([st,y])=>`${st}:${y}`));
+  const assessments=new Map(data.drought.assessments.map(([fips,year,date,d1])=>[`${fips}:${year}`,{date,d1}]));
+  const counts=new Map();let unplaced=0;
+  for(const r of data.geo){
+    if(r.state!==s.state||!years.includes(r.year)||r.bin<s.size||!r.july)continue;
+    if(!r.county){unplaced+=r.n;continue;}
+    const key=`${r.county}:${r.year}`,entry=counts.get(key)||{n:0,placed:0};
+    entry.n+=r.n;if(r.place==='P')entry.placed+=r.n;counts.set(key,entry);
+  }
+  const counties=data.drought.counties.filter(([st])=>st===s.state).map(([st,key,label])=>{
+    const annual=years.map(year=>{
+      const a=assessments.get(`${key}:${year}`),d1=a?.d1;
+      const date=typeof a?.date==='string'&&/^\d{8}$/.test(a.date)?new Date(Date.UTC(+a.date.slice(0,4),+a.date.slice(4,6)-1,+a.date.slice(6,8))):null;
+      const age=date?(Date.UTC(year,6,4)-date.getTime())/86400000:NaN;
+      const valid=typeof d1==='number'&&Number.isFinite(d1)&&d1>=0&&d1<=100&&age>=0&&age<=6&&date.getUTCDay()===2;
+      const fireCovered=coverage.has(`${st}:${year}`),c=counts.get(`${key}:${year}`)||{n:0,placed:0};
+      return {year,d1:valid?d1:null,date:valid?a.date:null,group:valid?(d1>=50?'Dry':'Other'):'Unavailable',
+        n:fireCovered?c.n:null,placed:fireCovered?c.placed:null};
+    });
+    const groups=['Dry','Other'].map(key=>{
+      const rows=annual.filter(r=>r.group===key&&r.n!==null),n=sum(rows,'n'),groupYears=rows.map(r=>r.year);
+      return {key,label:`${key} years`,years:groupYears,n,value:rows.length?n/rows.length:null};
+    });
+    return {key,label,annual,groups,n:sum(annual.filter(r=>r.n!==null),'n'),placed:sum(annual.filter(r=>r.placed!==null),'placed')};
+  }).sort((a,b)=>a.label.localeCompare(b.label,'en')||a.key.localeCompare(b.key));
+  const both=c=>c.groups.every(g=>g.years.length>0);
+  const selected=counties.find(c=>c.key===s.droughtCounty)||counties.find(c=>both(c)&&c.n>0)||counties.find(both)||counties.find(c=>c.annual.some(r=>r.group!=='Unavailable'))||counties[0]||null;
+  return {counties,selected,unplaced};
 }

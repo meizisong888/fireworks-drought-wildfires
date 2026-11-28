@@ -133,8 +133,8 @@ def main():
         page.select_option('#geo-metric', 'count')
         page.select_option('#size', '2')
         assert_stats('SD','full',1)
-        expect(page.locator('#drought-scope')).to_contain_text('All fire sizes (fixed model scope)')
-        passed('County placement sensitivity, independent state totals, acres switch, minimum-size filter and model scope')
+        expect(page.locator('#drought-scope')).to_contain_text('≥1 acre')
+        passed('County placement sensitivity, independent state totals, acres switch, minimum-size filter shared with drought')
 
         page.select_option('#size', '0')
         page.locator('[data-geo=states]').click()
@@ -157,19 +157,19 @@ def main():
         page.select_option('#period','2015')
         assert_stats('RI','2015')
         expect(page.locator('#timing-chart')).to_contain_text('No reported fires')
-        expect(page.locator('#drought-chart')).to_contain_text('No adjusted estimate for a single year')
-        assert page.locator('#time-stats .value').nth(3).inner_text() == '—'
-        page.locator('#drought-chart button').click()
-        expect(page.locator('#period')).to_have_value('recent')
         expect(page.locator('#drought-chart')).to_contain_text('No drought data for this state')
+        assert page.locator('#time-stats .value').nth(3).inner_text() == '—'
         page.select_option('#state','CA')
-        expect(page.locator('#drought-chart')).to_contain_text('Not estimable')
+        page.select_option('#period','recent')
+        expect(page.locator('#drought-county')).to_be_enabled()
+        assert page.locator('#drought-chart .drought-bar').count()==2
+        page.select_option('#drought-county','06025')
+        expect(page.locator('#drought-takeaway')).to_contain_text('0.5')
         page.select_option('#period','full')
-        expect(page.locator('#drought-takeaway')).to_contain_text('-0.23')
+        assert page.locator('#drought-year-table tbody tr').count()==10
         page.select_option('#state','ALL')
-        assert page.locator('#drought-chart .interval').count() == 9
-        expect(page.locator('#drought-takeaway')).to_contain_text('All nine')
-        passed('Recorded zero vs unsupported state vs single-year model vs CA non-estimable; full nine-state model')
+        expect(page.locator('#drought-chart')).to_contain_text('Choose a state')
+        passed('Recorded zero, unsupported state, California two-group comparison and explicit all-state scope')
 
         page.check('#include-anomalies')
         assert page.locator('#time-stats .value').first.inner_text() == '7,467'

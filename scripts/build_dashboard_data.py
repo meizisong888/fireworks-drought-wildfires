@@ -3,7 +3,7 @@
 
 No network access; never writes into Dashboard_Part2. pandas + numpy required.
 The county placement is the audited E2 result already persisted in clean/.
-The E4 estimator below is the balanced-panel equivalent of notebook cell 70.
+The drought panel reuses the E4 July 4 assessment rule for descriptive county-year comparisons.
 """
 from pathlib import Path
 import hashlib
@@ -37,7 +37,7 @@ def rows(frame):
     return json.loads(frame.to_json(orient='values', double_precision=8))
 
 
-def drought_models(fires):
+def drought_county_years(fires):
     parts = [pd.read_csv(SOURCE / f'phase3_data/raw/usdm_{s}_{y}.csv',
                          dtype={'FIPS': str, 'MapDate': str}) for s in DSTATES for y in YEARS]
     raw = pd.concat(parts, ignore_index=True)
@@ -55,83 +55,74 @@ def drought_models(fires):
     shape = ud.groupby('State').agg(counties=('FIPS', 'nunique'), dates=('MapDate', 'nunique'), n=('FIPS', 'size'))
     check((shape.counties * shape.dates == shape.n).all(), 'Complete county × assessment grid in every drought state')
     ud['map_date'] = pd.to_datetime(ud.MapDate, format='%Y%m%d')
+    county_list = ud[['State', 'FIPS', 'County']].drop_duplicates().sort_values(['State', 'County', 'FIPS'])
+    check(not county_list.FIPS.duplicated().any(), 'Drought county names map one-to-one to five-digit FIPS')
     cy_parts = []
     for year in YEARS:
         july4 = pd.Timestamp(year, 7, 4)
-        date = ud.loc[(ud.map_date <= july4) & (ud.map_date > july4 - pd.Timedelta(days=7)), 'map_date'].max()
-        check(0 <= (july4 - date).days <= 6 and date.dayofweek == 1, f'{year}: July 4 matched to preceding Tuesday, 0–6 days')
-        cy_parts.append(ud[ud.map_date == date][['FIPS', 'State', 'D1', 'MapDate']].assign(year=year))
+        candidates = ud[(ud.map_date <= july4) & (ud.map_date > july4 - pd.Timedelta(days=7))
+                        & ud.map_date.dt.dayofweek.eq(1)]
+        # Select independently per county, not from one statewide maximum date.
+        latest = candidates.sort_values('map_date').drop_duplicates('FIPS', keep='last')
+        panel = county_list.merge(latest[['FIPS', 'D1', 'MapDate']], on='FIPS', how='left', validate='one_to_one')
+        panel['year'] = year
+        observed = pd.to_datetime(panel.MapDate.dropna(), format='%Y%m%d')
+        check(((july4 - observed).dt.days.between(0, 6)).all() and observed.dt.dayofweek.eq(1).all(),
+              f'{year}: each observed county assessment is Tuesday, 0–6 days before July 4')
+        cy_parts.append(panel)
     cy = pd.concat(cy_parts, ignore_index=True)
-    check(len(cy) == 6800 and not cy.duplicated(['FIPS', 'year']).any(), 'E4: one observed assessment for each of 6,800 county-years')
-    cy['dry'] = cy.D1 >= 50
-    check(not cy.MapDate.eq('20180605').any(), 'Known Baca anomaly is outside the July 4 model assessments')
-
-    def panel(key, period):
-        fire = fires[fires.july & fires.fire_year.isin(period) & fires[key].notna()]
-        counts = fire.groupby([key, 'fire_year']).size().rename('fires')
-        t = cy[cy.year.isin(period)].merge(counts, left_on=['FIPS', 'year'], right_index=True, how='left')
-        # Only observed county-year assessment cells receive a recorded-fire zero.
-        t['fires'] = t.fires.fillna(0).astype(int)
-        return t
-
-    recent, full = panel('fips', YEARS[-4:]), panel('fips_best', YEARS)
-    # Consume the same random draws as E4's two preceding within-county checks,
-    # preserving the notebook's seeded bootstrap sequence exactly.
-    rng = np.random.default_rng(11)
-    for table in (recent, full):
-        for _, g in table.groupby('State'):
-            both = g.groupby('FIPS').dry.agg(['any', 'all'])
-            n = int((both['any'] & ~both['all']).sum())
-            if n:
-                for _ in range(1000):
-                    rng.choice(n, n)
-
-    def coef(x, y):
-        x = x - x.mean(axis=1, keepdims=True) - x.mean(axis=0, keepdims=True) + x.mean()
-        y = y - y.mean(axis=1, keepdims=True) - y.mean(axis=0, keepdims=True) + y.mean()
-        den = (x * x).sum()
-        return float((x * y).sum() / den) if den > 1e-12 else None
-
-    models = {}
-    for label, table in [('full', full), ('recent', recent)]:
-        models[label] = []
-        for state, g in table.groupby('State'):
-            # Preserve the notebook's county order when drawing seeded clusters.
-            # Sorting FIPS leaves the coefficient unchanged but changes resamples.
-            county_order = g.FIPS.unique()
-            x = g.pivot(index='FIPS', columns='year', values='dry').reindex(county_order).to_numpy(dtype=float)
-            y = g.pivot(index='FIPS', columns='year', values='fires').reindex(county_order).to_numpy(dtype=float)
-            b = coef(x, y)
-            lo = hi = None
-            if b is not None:
-                boots = []
-                for _ in range(500):
-                    pick = rng.choice(len(x), len(x))
-                    v = coef(x[pick], y[pick])
-                    if v is not None:
-                        boots.append(v)
-                lo, hi = [round(float(v), 2) for v in np.percentile(boots, [2.5, 97.5])]
-            eligible = fires[(fires.state == state) & fires.july & fires.fire_year.isin(g.year.unique())]
-            models[label].append(dict(state=state, counties=len(x), countyYears=len(g), fires=int(y.sum()),
-                                      omittedFires=int(len(eligible) - y.sum()), dryCountyYears=int(x.sum()),
-                                      otherCountyYears=int(x.size-x.sum()), estimate=round(b, 3) if b is not None else None,
-                                      low=lo, high=hi))
-    expected = {'CA': -.227, 'CO': .650, 'FL': -.032, 'MT': -.274, 'ND': .070,
-                'SD': .679, 'TX': .016, 'WA': .082, 'WY': .937}
-    check(all(r['estimate'] == expected[r['state']] for r in models['full']), 'All nine full-period model coefficients reproduce notebook E4')
-    check(all(r['low'] <= 0 <= r['high'] for r in models['full']), 'E4 full period: all nine 95% intervals cross zero')
-    check(next(r for r in models['recent'] if r['state'] == 'CA')['estimate'] is None,
-          'California 2021–2024 is not estimable, never represented as zero')
-    check(sum(r['low'] is not None and (r['low'] > 0 or r['high'] < 0) for r in models['recent']) == 2,
-          'E4 recent sensitivity: two intervals exclude zero (CO and FL)')
-    expected_intervals = {
-        'full': [(-.54,.01),(-.11,1.76),(-.10,.04),(-.86,.15),(-.18,.40),(-.41,1.84),(0,.04),(-.40,.46),(-1,3.27)],
-        'recent': [(None,None),(.22,3.74),(-.18,-.01),(-.63,.52),(-.63,.11),(-1.02,.66),(-.01,.02),(-.19,.84),(-.37,.85)]}
-    for period, intervals in expected_intervals.items():
-        check([(r['low'], r['high']) for r in models[period]] == intervals,
-              f'{period}: all saved notebook bootstrap intervals reproduced to published precision')
-    write('drought.json', dict(models=models, assessments=rows(cy[['FIPS', 'State', 'year', 'MapDate', 'D1']])))
-    return models
+    check(len(cy) == 6800 and not cy.duplicated(['FIPS', 'year']).any(),
+          'One explicit row per county-year, including unavailable assessments')
+    check(cy.D1.notna().sum() == 6800, 'Supplied snapshot: all 6,800 July 4 county assessments are available')
+    check(not cy.MapDate.eq('20180605').any(), 'Known Baca anomaly is outside the July 4 assessments')
+    # Coverage describes the fully retrieved reported-fire extract, not perfect reporting.
+    allcause = pd.read_csv(SOURCE / 'phase3_data/allcause_by_state_year_cause.csv')
+    fire_coverage = allcause[allcause.state.isin(DSTATES)][['state', 'fire_year']].drop_duplicates().sort_values(['state', 'fire_year'])
+    check(len(fire_coverage) == 90, 'All nine drought states have observed fire-extract coverage in each of ten years')
+    july = fires[fires.july & fires.fips_best.notna()]
+    counts = july.groupby(['fips_best', 'fire_year']).size()
+    cy['fires'] = [int(counts.get((r.FIPS, r.year), 0)) for r in cy.itertuples()]
+    # Fires remain in the shared geography aggregate, preserving exactly the same
+    # size bands and reported-preferred placement for every visualization.
+    matched = july[july.fips_best.isin(county_list.FIPS)]
+    check(cy.fires.sum() == len(matched), 'County-year July fire counts conserve all matched drought-state records')
+    write('drought.json', dict(
+        schemaVersion=2,
+        counties=rows(county_list),
+        columns=['fips', 'year', 'assessmentDate', 'd1'],
+        assessments=rows(cy[['FIPS', 'year', 'MapDate', 'D1']]),
+        fireCoverage=rows(fire_coverage)))
+    examples = {}
+    for fips, lo, hi in [('06025', 2021, 2024), ('46017', 2021, 2024),
+                         ('46017', 2015, 2024), ('46102', 2021, 2024), ('06001', 2021, 2024)]:
+        g = cy[(cy.FIPS == fips) & cy.year.between(lo, hi)]
+        groups = {}
+        for label, mask in [('Dry', g.D1.ge(50)), ('Other', g.D1.lt(50))]:
+            selected = g[mask]
+            groups[label] = dict(years=selected.year.tolist(), nYears=len(selected),
+                                 fires=int(selected.fires.sum()),
+                                 mean=float(selected.fires.mean()) if len(selected) else None)
+        examples[f'{fips} {lo}–{hi}'] = dict(
+            county=g.County.iloc[0],
+            annual=[dict(year=int(r.year), assessment=r.MapDate, d1=float(r.D1),
+                         group='Dry' if r.D1 >= 50 else 'Other', fires=int(r.fires)) for r in g.itertuples()],
+            groups=groups)
+    ca = examples['06025 2021–2024']
+    check([r['d1'] for r in ca['annual']] == [100, 100, 0, 0] and
+          [r['fires'] for r in ca['annual']] == [0, 1, 0, 1],
+          'Imperial CA 2021–2024: D1+ 100/100/0/0%, counts 0/1/0/1')
+    check(ca['groups']['Dry']['mean'] == ca['groups']['Other']['mean'] == .5,
+          'Imperial CA: two valid years and one fire per group, both means 0.5')
+    sd = examples['46017 2021–2024']
+    check([r['fires'] for r in sd['annual']] == [1, 1, 2, 0] and
+          sd['groups']['Dry']['mean'] == 1.5 and sd['groups']['Other']['mean'] == .5,
+          'Buffalo SD 2021–2024: counts 1/1/2/0; dry mean 1.5, other mean 0.5')
+    check(examples['46102 2021–2024']['groups']['Dry']['mean'] is None,
+          'Oglala Lakota recent: no dry years, not a zero dry-group average')
+    check(examples['06001 2021–2024']['groups']['Dry']['mean'] ==
+          examples['06001 2021–2024']['groups']['Other']['mean'] == 0,
+          'Alameda recent: two observed groups with true recorded-zero averages')
+    return examples
 
 
 def main():
@@ -218,7 +209,7 @@ def main():
         fields = ['fod_id', 'fire_name', 'date', 'fire_size', 'state', 'fips', 'county', 'county_name', 'fips_source', 'agency', 'nwcg_reporting_unit_name', 'possible_cross_system_dup']
         write(f'records/{state}.json', dict(columns=fields, rows=rows(g[fields])))
 
-    models = drought_models(fires)
+    drought_examples = drought_county_years(fires)
     headline = dict(n=len(base), july=int(base.july.sum()), july4=int(base.md.eq('07-04').sum()),
                     before=int(base.md.between('06-24', '06-30').sum()), after=int(base.md.between('07-08', '07-14').sum()),
                     largeN=int(base.fire_size.ge(1).sum()), largeJuly=int((base.fire_size.ge(1) & base.july).sum()))
@@ -234,7 +225,7 @@ def main():
         examples[f'{state} {lo}–{hi}'] = dict(n=len(g), july=int(g.july.sum()), july4=int(g.md.eq('07-04').sum()), acres=round(float(g.fire_size.sum()), 5))
     g = fires[(fires.state == 'SD') & fires.july & fires.fire_year.ge(2021)]
     check(int(g.fips.eq('46102').sum()) == 53 and int(g.fips.eq('46085').sum()) == 39, 'County examples: Oglala Lakota 53, Lyman 39 in July 1–7, 2021–2024')
-    checks = dict(checks=CHECKS, examples=examples, headline=headline, droughtModels=models,
+    checks = dict(checks=CHECKS, examples=examples, headline=headline, droughtExamples=drought_examples,
                   inputHashes={str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
                                for p in sorted(SOURCE.rglob('*')) if p.is_file()},
                   artifacts={str(p.relative_to(OUT)): p.stat().st_size for p in sorted(OUT.rglob('*.json'))})

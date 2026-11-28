@@ -33,24 +33,27 @@
     "Drought percentages are present and within 0\u2013100",
     "One known Baca County cumulative-order anomaly; source retained",
     "Complete county \u00d7 assessment grid in every drought state",
-    "2015: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "2016: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "2017: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "2018: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "2019: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "2020: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "2021: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "2022: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "2023: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "2024: July 4 matched to preceding Tuesday, 0\u20136 days",
-    "E4: one observed assessment for each of 6,800 county-years",
-    "Known Baca anomaly is outside the July 4 model assessments",
-    "All nine full-period model coefficients reproduce notebook E4",
-    "E4 full period: all nine 95% intervals cross zero",
-    "California 2021\u20132024 is not estimable, never represented as zero",
-    "E4 recent sensitivity: two intervals exclude zero (CO and FL)",
-    "full: all saved notebook bootstrap intervals reproduced to published precision",
-    "recent: all saved notebook bootstrap intervals reproduced to published precision",
+    "Drought county names map one-to-one to five-digit FIPS",
+    "2015: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "2016: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "2017: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "2018: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "2019: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "2020: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "2021: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "2022: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "2023: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "2024: each observed county assessment is Tuesday, 0\u20136 days before July 4",
+    "One explicit row per county-year, including unavailable assessments",
+    "Supplied snapshot: all 6,800 July 4 county assessments are available",
+    "Known Baca anomaly is outside the July 4 assessments",
+    "All nine drought states have observed fire-extract coverage in each of ten years",
+    "County-year July fire counts conserve all matched drought-state records",
+    "Imperial CA 2021\u20132024: D1+ 100/100/0/0%, counts 0/1/0/1",
+    "Imperial CA: two valid years and one fire per group, both means 0.5",
+    "Buffalo SD 2021\u20132024: counts 1/1/2/0; dry mean 1.5, other mean 0.5",
+    "Oglala Lakota recent: no dry years, not a zero dry-group average",
+    "Alameda recent: two observed groups with true recorded-zero averages",
     "County examples: Oglala Lakota 53, Lyman 39 in July 1\u20137, 2021\u20132024"
   ],
   "examples": {
@@ -94,227 +97,319 @@
     "largeN": 1698,
     "largeJuly": 752
   },
-  "droughtModels": {
-    "full": [
-      {
-        "state": "CA",
-        "counties": 58,
-        "countyYears": 580,
-        "fires": 77,
-        "omittedFires": 0,
-        "dryCountyYears": 281,
-        "otherCountyYears": 299,
-        "estimate": -0.227,
-        "low": -0.54,
-        "high": 0.01
-      },
-      {
-        "state": "CO",
-        "counties": 64,
-        "countyYears": 640,
-        "fires": 348,
-        "omittedFires": 0,
-        "dryCountyYears": 163,
-        "otherCountyYears": 477,
-        "estimate": 0.65,
-        "low": -0.11,
-        "high": 1.76
-      },
-      {
-        "state": "FL",
-        "counties": 67,
-        "countyYears": 670,
-        "fires": 31,
-        "omittedFires": 0,
-        "dryCountyYears": 38,
-        "otherCountyYears": 632,
-        "estimate": -0.032,
-        "low": -0.1,
-        "high": 0.04
-      },
-      {
-        "state": "MT",
-        "counties": 56,
-        "countyYears": 560,
-        "fires": 441,
-        "omittedFires": 0,
-        "dryCountyYears": 149,
-        "otherCountyYears": 411,
-        "estimate": -0.274,
-        "low": -0.86,
-        "high": 0.15
-      },
-      {
-        "state": "ND",
-        "counties": 53,
-        "countyYears": 530,
-        "fires": 221,
-        "omittedFires": 6,
-        "dryCountyYears": 122,
-        "otherCountyYears": 408,
-        "estimate": 0.07,
-        "low": -0.18,
-        "high": 0.4
-      },
-      {
-        "state": "SD",
-        "counties": 66,
-        "countyYears": 660,
-        "fires": 627,
-        "omittedFires": 1,
-        "dryCountyYears": 177,
-        "otherCountyYears": 483,
-        "estimate": 0.679,
-        "low": -0.41,
-        "high": 1.84
-      },
-      {
-        "state": "TX",
-        "counties": 254,
-        "countyYears": 2540,
-        "fires": 22,
-        "omittedFires": 0,
-        "dryCountyYears": 567,
-        "otherCountyYears": 1973,
-        "estimate": 0.016,
-        "low": -0.0,
-        "high": 0.04
-      },
-      {
-        "state": "WA",
-        "counties": 39,
-        "countyYears": 390,
-        "fires": 287,
-        "omittedFires": 0,
-        "dryCountyYears": 126,
-        "otherCountyYears": 264,
-        "estimate": 0.082,
-        "low": -0.4,
-        "high": 0.46
-      },
-      {
-        "state": "WY",
-        "counties": 23,
-        "countyYears": 230,
-        "fires": 380,
-        "omittedFires": 0,
-        "dryCountyYears": 58,
-        "otherCountyYears": 172,
-        "estimate": 0.937,
-        "low": -1.0,
-        "high": 3.27
+  "droughtExamples": {
+    "06025 2021\u20132024": {
+      "county": "Imperial County",
+      "annual": [
+        {
+          "year": 2021,
+          "assessment": "20210629",
+          "d1": 100.0,
+          "group": "Dry",
+          "fires": 0
+        },
+        {
+          "year": 2022,
+          "assessment": "20220628",
+          "d1": 100.0,
+          "group": "Dry",
+          "fires": 1
+        },
+        {
+          "year": 2023,
+          "assessment": "20230704",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 0
+        },
+        {
+          "year": 2024,
+          "assessment": "20240702",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 1
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2021,
+            2022
+          ],
+          "nYears": 2,
+          "fires": 1,
+          "mean": 0.5
+        },
+        "Other": {
+          "years": [
+            2023,
+            2024
+          ],
+          "nYears": 2,
+          "fires": 1,
+          "mean": 0.5
+        }
       }
-    ],
-    "recent": [
-      {
-        "state": "CA",
-        "counties": 58,
-        "countyYears": 232,
-        "fires": 30,
-        "omittedFires": 0,
-        "dryCountyYears": 116,
-        "otherCountyYears": 116,
-        "estimate": null,
-        "low": null,
-        "high": null
-      },
-      {
-        "state": "CO",
-        "counties": 64,
-        "countyYears": 256,
-        "fires": 224,
-        "omittedFires": 0,
-        "dryCountyYears": 81,
-        "otherCountyYears": 175,
-        "estimate": 1.57,
-        "low": 0.22,
-        "high": 3.74
-      },
-      {
-        "state": "FL",
-        "counties": 67,
-        "countyYears": 268,
-        "fires": 15,
-        "omittedFires": 0,
-        "dryCountyYears": 20,
-        "otherCountyYears": 248,
-        "estimate": -0.087,
-        "low": -0.18,
-        "high": -0.01
-      },
-      {
-        "state": "MT",
-        "counties": 56,
-        "countyYears": 224,
-        "fires": 163,
-        "omittedFires": 0,
-        "dryCountyYears": 95,
-        "otherCountyYears": 129,
-        "estimate": -0.025,
-        "low": -0.63,
-        "high": 0.52
-      },
-      {
-        "state": "ND",
-        "counties": 53,
-        "countyYears": 212,
-        "fires": 68,
-        "omittedFires": 0,
-        "dryCountyYears": 56,
-        "otherCountyYears": 156,
-        "estimate": -0.24,
-        "low": -0.63,
-        "high": 0.11
-      },
-      {
-        "state": "SD",
-        "counties": 66,
-        "countyYears": 264,
-        "fires": 178,
-        "omittedFires": 0,
-        "dryCountyYears": 113,
-        "otherCountyYears": 151,
-        "estimate": -0.054,
-        "low": -1.02,
-        "high": 0.66
-      },
-      {
-        "state": "TX",
-        "counties": 254,
-        "countyYears": 1016,
-        "fires": 7,
-        "omittedFires": 0,
-        "dryCountyYears": 333,
-        "otherCountyYears": 683,
-        "estimate": 0.004,
-        "low": -0.01,
-        "high": 0.02
-      },
-      {
-        "state": "WA",
-        "counties": 39,
-        "countyYears": 156,
-        "fires": 100,
-        "omittedFires": 0,
-        "dryCountyYears": 47,
-        "otherCountyYears": 109,
-        "estimate": 0.313,
-        "low": -0.19,
-        "high": 0.84
-      },
-      {
-        "state": "WY",
-        "counties": 23,
-        "countyYears": 92,
-        "fires": 43,
-        "omittedFires": 0,
-        "dryCountyYears": 40,
-        "otherCountyYears": 52,
-        "estimate": 0.123,
-        "low": -0.37,
-        "high": 0.85
+    },
+    "46017 2021\u20132024": {
+      "county": "Buffalo County",
+      "annual": [
+        {
+          "year": 2021,
+          "assessment": "20210629",
+          "d1": 100.0,
+          "group": "Dry",
+          "fires": 1
+        },
+        {
+          "year": 2022,
+          "assessment": "20220628",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 1
+        },
+        {
+          "year": 2023,
+          "assessment": "20230704",
+          "d1": 100.0,
+          "group": "Dry",
+          "fires": 2
+        },
+        {
+          "year": 2024,
+          "assessment": "20240702",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2021,
+            2023
+          ],
+          "nYears": 2,
+          "fires": 3,
+          "mean": 1.5
+        },
+        "Other": {
+          "years": [
+            2022,
+            2024
+          ],
+          "nYears": 2,
+          "fires": 1,
+          "mean": 0.5
+        }
       }
-    ]
+    },
+    "46017 2015\u20132024": {
+      "county": "Buffalo County",
+      "annual": [
+        {
+          "year": 2015,
+          "assessment": "20150630",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 1
+        },
+        {
+          "year": 2016,
+          "assessment": "20160628",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 8
+        },
+        {
+          "year": 2017,
+          "assessment": "20170704",
+          "d1": 100.0,
+          "group": "Dry",
+          "fires": 17
+        },
+        {
+          "year": 2018,
+          "assessment": "20180703",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 2
+        },
+        {
+          "year": 2019,
+          "assessment": "20190702",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 0
+        },
+        {
+          "year": 2020,
+          "assessment": "20200630",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 0
+        },
+        {
+          "year": 2021,
+          "assessment": "20210629",
+          "d1": 100.0,
+          "group": "Dry",
+          "fires": 1
+        },
+        {
+          "year": 2022,
+          "assessment": "20220628",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 1
+        },
+        {
+          "year": 2023,
+          "assessment": "20230704",
+          "d1": 100.0,
+          "group": "Dry",
+          "fires": 2
+        },
+        {
+          "year": 2024,
+          "assessment": "20240702",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2017,
+            2021,
+            2023
+          ],
+          "nYears": 3,
+          "fires": 20,
+          "mean": 6.666666666666667
+        },
+        "Other": {
+          "years": [
+            2015,
+            2016,
+            2018,
+            2019,
+            2020,
+            2022,
+            2024
+          ],
+          "nYears": 7,
+          "fires": 12,
+          "mean": 1.7142857142857142
+        }
+      }
+    },
+    "46102 2021\u20132024": {
+      "county": "Oglala Lakota County",
+      "annual": [
+        {
+          "year": 2021,
+          "assessment": "20210629",
+          "d1": 2.54,
+          "group": "Other",
+          "fires": 30
+        },
+        {
+          "year": 2022,
+          "assessment": "20220628",
+          "d1": 34.68,
+          "group": "Other",
+          "fires": 12
+        },
+        {
+          "year": 2023,
+          "assessment": "20230704",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 0
+        },
+        {
+          "year": 2024,
+          "assessment": "20240702",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 11
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [],
+          "nYears": 0,
+          "fires": 0,
+          "mean": null
+        },
+        "Other": {
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "nYears": 4,
+          "fires": 53,
+          "mean": 13.25
+        }
+      }
+    },
+    "06001 2021\u20132024": {
+      "county": "Alameda County",
+      "annual": [
+        {
+          "year": 2021,
+          "assessment": "20210629",
+          "d1": 100.0,
+          "group": "Dry",
+          "fires": 0
+        },
+        {
+          "year": 2022,
+          "assessment": "20220628",
+          "d1": 100.0,
+          "group": "Dry",
+          "fires": 0
+        },
+        {
+          "year": 2023,
+          "assessment": "20230704",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 0
+        },
+        {
+          "year": 2024,
+          "assessment": "20240702",
+          "d1": 0.0,
+          "group": "Other",
+          "fires": 0
+        }
+      ],
+      "groups": {
+        "Dry": {
+          "years": [
+            2021,
+            2022
+          ],
+          "nYears": 2,
+          "fires": 0,
+          "mean": 0.0
+        },
+        "Other": {
+          "years": [
+            2023,
+            2024
+          ],
+          "nYears": 2,
+          "fires": 0,
+          "mean": 0.0
+        }
+      }
+    }
   },
   "inputHashes": {
     "Dashboard_Part2/Part2_cleaning_and_analysis.ipynb": "6e167e95e24ca1e2e42c41d067704fd63b8a0751a8cecdd31e6372272cc86bb3",
@@ -664,7 +759,7 @@
   "artifacts": {
     "all-cause.json": 11878,
     "daily.json": 130029,
-    "drought.json": 245193,
+    "drought.json": 231159,
     "geography.json": 198404,
     "metadata.json": 104224,
     "records/AL.json": 1019,

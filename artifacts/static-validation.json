@@ -1,6 +1,6 @@
 {
   "sourceFilesUnchanged": 343,
-  "uniqueElementIDs": 55,
+  "uniqueElementIDs": 59,
   "localAssets": [
     "assets/favicon.svg",
     "assets/css/styles.css",
@@ -10,5 +10,5 @@
   "relativeImports": true,
   "anchorsValid": true,
   "rawArchivesOrNotebooksInDocs": false,
-  "deployableBytes": 2065980
+  "deployableBytes": 2057584
 }
