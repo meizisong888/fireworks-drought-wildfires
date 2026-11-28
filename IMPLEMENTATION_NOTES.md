@@ -93,7 +93,7 @@ The descriptive drought suite passed **12 check groups** (`artifacts/drought-val
 
 A repeated build produced byte-identical output for all 54 JSON files, and all 53 non-drought JSON files are unchanged from the previous site (`artifacts/rebuild-validation.json`). Static checks validate local paths, imports, anchor targets, unique IDs and the 343-file original archive comparison (`artifacts/static-validation.json`). The demo route and actual captioned recording were updated to show the new bars and annual table.
 
-The public repository and GitHub Pages publication were authorized by the user. Pages uses `main` and `/docs`, with HTTPS enforced. `artifacts/live-deployment-validation.json` records the original deployment and predates this replacement; it is historical evidence, not a check of the new drought UI. The new suite can also run against the live URL using its `--url` argument.
+The public repository and GitHub Pages publication were authorized by the user. Pages uses `main` and `/docs`, with HTTPS enforced. `artifacts/live-deployment-validation.json` records the original deployment and predates this replacement; it is historical evidence, not a check of the new drought UI. The new suite also ran against the live URL and passed all 12 check groups with no console errors or failed ordinary resources (`artifacts/drought-live-validation.json`). Seven deployed files matched local SHA-256 values (`artifacts/drought-deployment-assets.json`); the implementation deployment succeeded in GitHub Actions run 46088658896. The updated actual backup video is 181.2 seconds at 1280×800; Chromium decoded the drought segment and completed playback.
 
 ### Independently checked county examples
 

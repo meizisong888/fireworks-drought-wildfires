@@ -71,6 +71,8 @@ The completed Chromium run covers 17 groups of checks: source-to-screen values, 
 
 The additional drought suite passed **12 check groups**, including source-CSV comparisons, California and South Dakota, full/recent periods, all four size thresholds, independent county selection, URL restoration, PNG captions, zero/one-group cases and missing-data fixtures. The supplied 6,800 July assessments are all available; missing-data fixtures are intercepted responses on isolated test pages, not fabricated deployment data. See [artifacts/drought-validation.json](artifacts/drought-validation.json). To test the deployed site, run `python tests/drought_dashboard.py --url https://meizisong888.github.io/fireworks-drought-wildfires/`.
 
+The updated public GitHub Pages site also passed all 12 drought check groups on November 27, 2026. Seven deployed HTML/CSS/JS/data files matched the local version byte-for-byte. See [live browser results](artifacts/drought-live-validation.json) and [deployed asset hashes](artifacts/drought-deployment-assets.json).
+
 Chromium was actually exercised at widths 1440, 1280, 768, 390 and 320 pixels, with no unresolved console errors or failed ordinary resources. The original deployment check is retained as historical evidence in [artifacts/live-deployment-validation.json](artifacts/live-deployment-validation.json); it predates the descriptive drought replacement. Firefox, Safari, assistive technology with a screen reader, and an actual classroom projector have not been tested.
 
 ## Publish `docs/` with GitHub Pages

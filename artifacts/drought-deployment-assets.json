@@ -1,0 +1,49 @@
+{
+  "url": "https://meizisong888.github.io/fireworks-drought-wildfires/",
+  "implementationCommit": "d4088f3e02ad7161801d9ca125ab695d761dc1f8",
+  "deploymentRun": 46088658896,
+  "files": [
+    {
+      "path": "index.html",
+      "httpStatus": 200,
+      "sha256": "3fd0e48ecf7761b62ae09faf8bb0f1151d1ab76a2ac0cf37751d5ba26a10b16a",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/css/styles.css",
+      "httpStatus": 200,
+      "sha256": "5f853e9051b9f5f9469021a00e6f68bc608c6c79b3af3cb8fb8c506765cb7b3e",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/app.js",
+      "httpStatus": 200,
+      "sha256": "d7b5bbb32d3133476880fdd1ed4b52a53af0d80d98d3132ac29ebddfebc801dd",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/charts.js",
+      "httpStatus": 200,
+      "sha256": "9e769ea7903b55e3abf2464495b638832fa310189c7d6199715831eb0ac55225",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/js/data.js",
+      "httpStatus": 200,
+      "sha256": "b6de3bfcb974b3eaee7e13be4558738828544a3da59495280a6f6529d4118cbc",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/data/drought.json",
+      "httpStatus": 200,
+      "sha256": "d312d9fc7ca514c76ea5123b638b67e8e3e039055e46a605eb5dd7819bb2e66d",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/data/metadata.json",
+      "httpStatus": 200,
+      "sha256": "127eb8824037966a6c3f4616401583cd5fd47997bf04a6d219736e0f63b8c386",
+      "matchesLocal": true
+    }
+  ]
+}
